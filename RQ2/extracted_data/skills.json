@@ -1,0 +1,133 @@
+{
+ "distinct skills": 1451,
+ "repositories per skill": {
+  "one": 1376,
+  "% one": 94.8312,
+  "two to five": 64,
+  "more than five": 11
+ },
+ "where skills are stored": {
+  "repository": 1423,
+  "plugin": 21,
+  "builtin": 4,
+  "plugin and repository": 3
+ },
+ "stored in some repositories and part of a plugin in others": [
+  "nx-generate",
+  "nx-workspace",
+  "run-tests"
+ ],
+ "calls per skill": {
+  "median": 3.0,
+  "most called": {
+   "pr-finisher": 3715,
+   "agentic-workflows": 2265,
+   "copilot-review": 1960
+  }
+ },
+ "skills called in more than five repositories": {
+  "S0526": {
+   "name": "customize-cloud-agent",
+   "repositories": 69,
+   "owners": 63,
+   "source": "builtin",
+   "calls": 93
+  },
+  "S0527": {
+   "name": "customize-cloud-agent",
+   "repositories": 40,
+   "owners": 38,
+   "source": "builtin",
+   "calls": 47
+  },
+  "S0089": {
+   "name": "agentic-workflows",
+   "repositories": 22,
+   "owners": 11,
+   "source": "repository",
+   "calls": 890
+  },
+  "S0528": {
+   "name": "customizing-copilot-cloud-agents-environment",
+   "repositories": 20,
+   "owners": 19,
+   "source": "builtin",
+   "calls": 26
+  },
+  "S0244": {
+   "name": "brainstorming",
+   "repositories": 8,
+   "owners": 8,
+   "source": "repository",
+   "calls": 136
+  },
+  "S0414": {
+   "name": "coding",
+   "repositories": 7,
+   "owners": 1,
+   "source": "repository",
+   "calls": 54
+  },
+  "S0323": {
+   "name": "ci-analysis",
+   "repositories": 6,
+   "owners": 2,
+   "source": "plugin",
+   "calls": 124
+  },
+  "S1599": {
+   "name": "test-driven-development",
+   "repositories": 6,
+   "owners": 6,
+   "source": "repository",
+   "calls": 115
+  },
+  "S1566": {
+   "name": "systematic-debugging",
+   "repositories": 6,
+   "owners": 6,
+   "source": "repository",
+   "calls": 105
+  },
+  "S1328": {
+   "name": "receiving-code-review",
+   "repositories": 6,
+   "owners": 6,
+   "source": "repository",
+   "calls": 65
+  },
+  "S1143": {
+   "name": "openspec-apply-change",
+   "repositories": 6,
+   "owners": 6,
+   "source": "repository",
+   "calls": 29
+  }
+ },
+ "names and descriptions": {
+  "name length, characters (median)": 16.0,
+  "name length, words (median)": 2.0,
+  "% lowercase and hyphen-separated": 98.5527,
+  "skills with a name containing": {
+   "test/testing/tests": 149,
+   "review": 98,
+   "pr": 96,
+   "code": 73,
+   "ci": 36,
+   "docs": 31,
+   "github": 31,
+   "fix": 28
+  },
+  "description length, words (median)": 31.0,
+  "% that state when to use the skill": 55.6857,
+  "% that list trigger phrases": 16.4714,
+  "% that state when not to use the skill": 5.78911,
+  "descriptions that start with use": 199
+ },
+ "description length and invocation": {
+  "repositories": 233,
+  "% where invoked skills have the shorter description": 45.9227,
+  "% where they have the longer one": 49.7854
+ },
+ "Spearman's rho, description length and number of calls": -0.0347786
+}

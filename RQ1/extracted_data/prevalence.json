@@ -1,0 +1,342 @@
+{
+ "study dataset": {
+  "repositories": 742,
+  "sessions": 104239,
+  "skill sessions": 20710,
+  "tasks": 59519,
+  "skill calls": 30944
+ },
+ "% of a repository's sessions that call a skill": {
+  "all repositories": {
+   "repositories": 742,
+   "median": 11.1111,
+   "median_ci": [
+    10.1195,
+    13.0448
+   ],
+   "q1": 5.55556,
+   "q3": 25.0,
+   "mean": 18.5531,
+   "mean_ci": [
+    17.2533,
+    19.97
+   ]
+  },
+  "repository-stored skills": {
+   "repositories": 528,
+   "median": 14.3919,
+   "median_ci": [
+    12.2807,
+    17.2414
+   ],
+   "q1": 6.66667,
+   "q3": 29.3042,
+   "mean": 20.773,
+   "mean_ci": [
+    19.221,
+    22.3768
+   ]
+  },
+  "built-in or plugin skills only": {
+   "repositories": 214,
+   "median": 7.69231,
+   "median_ci": [
+    6.66667,
+    9.09091
+   ],
+   "q1": 3.25269,
+   "q3": 14.2857,
+   "mean": 13.0759,
+   "mean_ci": [
+    10.9604,
+    15.3119
+   ]
+  },
+  "50+ sessions": {
+   "repositories": 279,
+   "median": 8.53659,
+   "median_ci": [
+    6.20155,
+    10.7692
+   ],
+   "q1": 2.52346,
+   "q3": 20.7005,
+   "mean": 14.2956,
+   "mean_ci": [
+    12.5884,
+    16.1646
+   ]
+  }
+ },
+ "% of a repository's tasks that call a skill": {
+  "all repositories": {
+   "repositories": 742,
+   "median": 19.9415,
+   "median_ci": [
+    17.5537,
+    21.4286
+   ],
+   "q1": 9.11176,
+   "q3": 37.5,
+   "mean": 26.7204,
+   "mean_ci": [
+    25.0768,
+    28.4915
+   ]
+  },
+  "repository-stored skills": {
+   "repositories": 528,
+   "median": 22.2222,
+   "median_ci": [
+    20.0,
+    25.0
+   ],
+   "q1": 11.0294,
+   "q3": 42.8571,
+   "mean": 29.4579,
+   "mean_ci": [
+    27.4712,
+    31.5036
+   ]
+  },
+  "built-in or plugin skills only": {
+   "repositories": 214,
+   "median": 14.2857,
+   "median_ci": [
+    11.5385,
+    16.6667
+   ],
+   "q1": 6.25,
+   "q3": 25.0,
+   "mean": 19.9662,
+   "mean_ci": [
+    17.2778,
+    22.7618
+   ]
+  },
+  "50+ sessions": {
+   "repositories": 279,
+   "median": 13.9785,
+   "median_ci": [
+    11.1111,
+    17.3305
+   ],
+   "q1": 4.66933,
+   "q3": 28.3937,
+   "mean": 21.6219,
+   "mean_ci": [
+    19.0434,
+    24.3888
+   ]
+  }
+ },
+ "% of repositories that call a skill in fewer than 10% of their sessions": 42.9919,
+ "within skill sessions": {
+  "all repositories": {
+   "repositories with 5+ skill sessions": 335,
+   "% with a single skill call": {
+    "repositories": 335,
+    "median": 91.3043,
+    "median_ci": [
+     88.8889,
+     94.1176
+    ],
+    "q1": 75.1712,
+    "q3": 100.0,
+    "mean": 83.781,
+    "mean_ci": [
+     81.5841,
+     85.9743
+    ]
+   },
+   "mean skill calls": {
+    "repositories": 335,
+    "median": 1.10256,
+    "median_ci": [
+     1.06452,
+     1.125
+    ],
+    "q1": 1.0,
+    "q3": 1.41381,
+    "mean": 1.34005,
+    "mean_ci": [
+     1.27283,
+     1.41675
+    ]
+   },
+   "mean distinct skills": {
+    "repositories": 335,
+    "median": 1.02,
+    "median_ci": [
+     1.0,
+     1.07692
+    ],
+    "q1": 1.0,
+    "q3": 1.27273,
+    "mean": 1.24007,
+    "mean_ci": [
+     1.18708,
+     1.30028
+    ]
+   },
+   "median skill calls": {
+    "repositories": 335,
+    "median": 1.0,
+    "median_ci": [
+     1.0,
+     1.0
+    ],
+    "q1": 1.0,
+    "q3": 1.0,
+    "mean": 1.14328,
+    "mean_ci": [
+     1.09254,
+     1.20451
+    ]
+   },
+   "median distinct skills": {
+    "repositories": 335,
+    "median": 1.0,
+    "median_ci": [
+     1.0,
+     1.0
+    ],
+    "q1": 1.0,
+    "q3": 1.0,
+    "mean": 1.10299,
+    "mean_ci": [
+     1.06269,
+     1.14776
+    ]
+   }
+  },
+  "50+ sessions": {
+   "repositories with 5+ skill sessions": 194,
+   "% with a single skill call": {
+    "repositories": 194,
+    "median": 89.0023,
+    "median_ci": [
+     85.8896,
+     92.508
+    ],
+    "q1": 73.0134,
+    "q3": 100.0,
+    "mean": 83.4154,
+    "mean_ci": [
+     80.7935,
+     85.9774
+    ]
+   },
+   "mean skill calls": {
+    "repositories": 194,
+    "median": 1.1137,
+    "median_ci": [
+     1.08514,
+     1.16667
+    ],
+    "q1": 1.0,
+    "q3": 1.42749,
+    "mean": 1.36212,
+    "mean_ci": [
+     1.26945,
+     1.46417
+    ]
+   },
+   "mean distinct skills": {
+    "repositories": 194,
+    "median": 1.08135,
+    "median_ci": [
+     1.03542,
+     1.1137
+    ],
+    "q1": 1.0,
+    "q3": 1.28373,
+    "mean": 1.24619,
+    "mean_ci": [
+     1.17904,
+     1.32948
+    ]
+   },
+   "median skill calls": {
+    "repositories": 194,
+    "median": 1.0,
+    "median_ci": [
+     1.0,
+     1.0
+    ],
+    "q1": 1.0,
+    "q3": 1.0,
+    "mean": 1.11082,
+    "mean_ci": [
+     1.05155,
+     1.19336
+    ]
+   },
+   "median distinct skills": {
+    "repositories": 194,
+    "median": 1.0,
+    "median_ci": [
+     1.0,
+     1.0
+    ],
+    "q1": 1.0,
+    "q3": 1.0,
+    "mean": 1.06701,
+    "mean_ci": [
+     1.03093,
+     1.11082
+    ]
+   }
+  }
+ },
+ "concentration of skill calls": {
+  "% by the top 10 repositories": 63.4404,
+  "% by the top 10 skills": 51.283,
+  "top repository": "github/gh-aw",
+  "% by the top repository": 38.3273,
+  "repositories calling the skill": {
+   "pr-finisher": 2,
+   "copilot-review": 2,
+   "merge-branch": 244
+  }
+ },
+ "Table 2: without the repositories with the most skill calls": {
+  "top 0 excluded": {
+   "session prevalence, median repository %": 11.1111,
+   "skill calls retained": 30944,
+   "% retained": 100.0
+  },
+  "top 1 excluded": {
+   "session prevalence, median repository %": 11.1111,
+   "skill calls retained": 19084,
+   "% retained": 61.6727
+  },
+  "top 5 excluded": {
+   "session prevalence, median repository %": 11.1111,
+   "skill calls retained": 14143,
+   "% retained": 45.7051
+  },
+  "top 10 excluded": {
+   "session prevalence, median repository %": 10.9772,
+   "skill calls retained": 11313,
+   "% retained": 36.5596
+  }
+ },
+ "models": {
+  "gpt": {
+   "% of skill sessions": 63.0806,
+   "% of non-skill sessions": 30.0363,
+   "% of its sessions that call a skill": 34.2411
+  },
+  "claude": {
+   "% of skill sessions": 36.2578,
+   "% of non-skill sessions": 68.4696,
+   "% of its sessions that call a skill": 11.6057
+  },
+  "repositories with 20+ sessions of each": {
+   "repositories": 188,
+   "gpt, mean %": 21.4559,
+   "claude, mean %": 7.51744
+  }
+ }
+}

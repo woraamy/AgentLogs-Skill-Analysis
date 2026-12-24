@@ -1,0 +1,62 @@
+{
+ "skill texts in the logs": {
+  "blocks": 27799,
+  "% of blocks without a YAML header": 76.7797,
+  "distinct texts": 2456,
+  "% matched by a file on GitHub": 87.2557,
+  "% matched by a file in GitSkills": 40.7166,
+  "matched only by GitSkills": 107
+ },
+ "name-repository pairs": {
+  "pairs": 2206,
+  "with more than one text": 433,
+  "with a name and description": 1755,
+  "without, by reason": {
+   "built-in without a published header": 243,
+   "not found by the runtime": 128,
+   "no header": 40,
+   "no logged text or file": 7
+  }
+ },
+ "all skill calls": {
+  "calls": 30944,
+  "sessions": 20710,
+  "repositories": 742,
+  "distinct skills": 1451
+ },
+ "main sample (calls to classified skills)": {
+  "calls": 28365,
+  "sessions": 18952,
+  "repositories": 605,
+  "distinct skills": 1451,
+  "% of calls": 91.6656,
+  "% of skill sessions": 91.5113
+ },
+ "main sample, repository-stored skills": {
+  "calls": 28236,
+  "sessions": 18825,
+  "repositories": 505,
+  "distinct skills": 1448
+ },
+ "main sample, built-in or plugin skills only": {
+  "calls": 129,
+  "sessions": 127,
+  "repositories": 100,
+  "distinct skills": 6
+ },
+ "repositories without a classified skill": {
+  "repositories": 137,
+  "called only merge-branch": 111
+ },
+ "automated skill sessions": {
+  "sessions": 4878,
+  "in the main sample": 4822,
+  "% of the main sample": 25.4432
+ },
+ "main sample without automated sessions": {
+  "calls": 21641,
+  "sessions": 14130,
+  "repositories": 602,
+  "distinct skills": 1441
+ }
+}

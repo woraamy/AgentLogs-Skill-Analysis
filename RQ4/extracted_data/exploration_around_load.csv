@@ -1,0 +1,73 @@
+matched_on,calls_from_load,group,sessions,repositories,skill_sessions_%,matched_sessions_%,difference,low,high,sessions_compared
+repository,10 calls before,explore,4902,382,28.4819,35.1638,-6.68199,-9.27946,-4.11301,all sessions
+repository,10 calls before,write,4902,382,4.78137,6.14165,-1.36028,-2.30334,-0.375475,all sessions
+repository,20 calls after,explore,20159,698,35.6463,32.3346,3.31175,1.62851,4.95848,all sessions
+repository,20 calls after,write,20159,698,4.57642,7.13474,-2.55832,-3.04649,-2.0782,all sessions
+repository,-20..-11,explore,2862,252,39.252,38.5746,0.67738,-2.79023,3.8749,all sessions
+repository,-20..-11,write,2862,252,5.46301,6.19801,-0.734992,-1.89686,0.546559,all sessions
+repository,-10..-6,explore,3416,300,34.154,36.3299,-2.17583,-5.47302,1.08165,all sessions
+repository,-10..-6,write,3416,300,6.81492,7.26113,-0.446209,-2.02335,1.26198,all sessions
+repository,-5..-1,explore,4902,382,27.7323,34.0424,-6.31006,-9.11279,-3.55967,all sessions
+repository,-5..-1,write,4902,382,4.60797,6.79991,-2.19194,-3.20968,-1.10081,all sessions
+repository,0..4,explore,20159,698,36.9056,36.6972,0.208414,-1.86685,2.28733,all sessions
+repository,0..4,write,20159,698,1.97384,4.49406,-2.52021,-3.0088,-2.03029,all sessions
+repository,5..9,explore,19555,679,38.9064,35.2253,3.68113,1.35774,5.86701,all sessions
+repository,5..9,write,19555,679,4.47176,7.32087,-2.8491,-3.60745,-2.10039,all sessions
+repository,10..19,explore,18485,643,34.0043,29.3445,4.65981,2.69382,6.70399,all sessions
+repository,10..19,write,18485,643,5.57061,8.25565,-2.68505,-3.32831,-2.00711,all sessions
+repository,20..39,explore,15728,544,27.467,22.4569,5.01005,3.28889,6.75122,all sessions
+repository,20..39,write,15728,544,6.75051,9.08688,-2.33636,-3.08973,-1.54129,all sessions
+repository and ask_type,10 calls before,explore,4487,289,32.3191,36.3915,-4.07245,-7.24088,-1.15845,all sessions
+repository and ask_type,10 calls before,write,4487,289,4.97971,6.98584,-2.00614,-2.90476,-0.982768,all sessions
+repository and ask_type,20 calls after,explore,18777,506,38.582,31.9024,6.6796,4.83741,8.64138,all sessions
+repository and ask_type,20 calls after,write,18777,506,4.7824,8.23638,-3.45398,-4.03463,-2.87663,all sessions
+repository and ask_type,-20..-11,explore,2591,202,42.3705,39.0975,3.27306,-0.68544,6.9398,all sessions
+repository and ask_type,-20..-11,write,2591,202,5.49647,6.43725,-0.940772,-2.27464,0.595592,all sessions
+repository and ask_type,-10..-6,explore,3101,242,36.4718,37.4014,-0.929614,-4.54895,2.84402,all sessions
+repository and ask_type,-10..-6,write,3101,242,6.67013,7.67737,-1.00724,-2.63958,0.685355,all sessions
+repository and ask_type,-5..-1,explore,4487,289,31.3153,34.8756,-3.5603,-7.02557,-0.368808,all sessions
+repository and ask_type,-5..-1,write,4487,289,4.81307,7.77703,-2.96396,-4.1041,-1.75688,all sessions
+repository and ask_type,0..4,explore,18777,506,42.0663,37.6448,4.42148,2.18026,6.61355,all sessions
+repository and ask_type,0..4,write,18777,506,2.11321,5.08148,-2.96827,-3.53945,-2.34444,all sessions
+repository and ask_type,5..9,explore,18187,484,41.4284,34.6983,6.73014,4.32138,9.26613,all sessions
+repository and ask_type,5..9,write,18187,484,4.07881,8.41205,-4.33324,-5.28131,-3.30189,all sessions
+repository and ask_type,10..19,explore,17155,451,36.1339,28.1606,7.97324,5.5469,10.3228,all sessions
+repository and ask_type,10..19,write,17155,451,6.01402,9.27849,-3.26447,-4.1531,-2.4087,all sessions
+repository and ask_type,20..39,explore,14588,373,28.9723,21.6074,7.36492,5.50806,9.34678,all sessions
+repository and ask_type,20..39,write,14588,373,7.45408,10.0577,-2.60357,-3.47907,-1.66192,all sessions
+repository,10 calls before,explore,3331,298,30.4687,38.2848,-7.81612,-10.7809,-4.84564,first sessions of a task
+repository,10 calls before,write,3331,298,5.08271,5.40286,-0.320153,-1.48338,0.930218,first sessions of a task
+repository,20 calls after,explore,13656,547,37.9402,36.9677,0.972479,-1.05874,2.86233,first sessions of a task
+repository,20 calls after,write,13656,547,4.1223,6.16582,-2.04352,-2.53236,-1.55374,first sessions of a task
+repository,-20..-11,explore,1883,196,44.698,42.0247,2.67337,-1.32594,6.34741,first sessions of a task
+repository,-20..-11,write,1883,196,5.82384,5.63061,0.193234,-1.26217,1.71984,first sessions of a task
+repository,-10..-6,explore,2229,236,36.3615,39.8312,-3.46968,-7.15272,0.175995,first sessions of a task
+repository,-10..-6,write,2229,236,7.40605,6.37208,1.03397,-0.922341,3.05667,first sessions of a task
+repository,-5..-1,explore,3331,298,29.3961,36.9691,-7.57299,-10.6962,-4.34448,first sessions of a task
+repository,-5..-1,write,3331,298,4.86375,6.24053,-1.37678,-2.59971,-0.0183191,first sessions of a task
+repository,0..4,explore,13656,547,39.6105,41.3124,-1.70191,-3.96982,0.591443,first sessions of a task
+repository,0..4,write,13656,547,1.59565,3.58516,-1.98951,-2.50333,-1.47933,first sessions of a task
+repository,5..9,explore,13278,523,42.0937,40.1855,1.90818,-0.618866,4.34688,first sessions of a task
+repository,5..9,write,13278,523,3.53054,5.82321,-2.29267,-2.9943,-1.59032,first sessions of a task
+repository,10..19,explore,12506,498,36.598,33.9478,2.65027,0.166071,5.09797,first sessions of a task
+repository,10..19,write,12506,498,5.10527,7.23971,-2.13445,-2.82014,-1.48874,first sessions of a task
+repository,20..39,explore,10963,430,28.3983,25.0938,3.30452,1.26513,5.2975,first sessions of a task
+repository,20..39,write,10963,430,6.61617,8.90247,-2.28631,-3.02277,-1.46822,first sessions of a task
+repository and ask_type,10 calls before,explore,2993,222,33.6513,40.1808,-6.52952,-10.0464,-3.05459,first sessions of a task
+repository and ask_type,10 calls before,write,2993,222,4.49095,5.59483,-1.10389,-2.22793,-6.15546e-05,first sessions of a task
+repository and ask_type,20 calls after,explore,12447,371,39.579,35.8569,3.72209,1.57298,5.95633,first sessions of a task
+repository and ask_type,20 calls after,write,12447,371,4.31161,6.84188,-2.53027,-3.26283,-1.83543,first sessions of a task
+repository and ask_type,-20..-11,explore,1661,154,46.2125,41.7136,4.49885,0.060418,8.70868,first sessions of a task
+repository and ask_type,-20..-11,write,1661,154,5.57731,5.12781,0.449501,-1.23413,2.31356,first sessions of a task
+repository and ask_type,-10..-6,explore,1971,182,38.0249,39.844,-1.81911,-5.86755,2.12951,first sessions of a task
+repository and ask_type,-10..-6,write,1971,182,6.46083,6.31061,0.150221,-1.78871,2.27592,first sessions of a task
+repository and ask_type,-5..-1,explore,2993,222,32.5862,38.7327,-6.14649,-9.91106,-2.34481,first sessions of a task
+repository and ask_type,-5..-1,write,2993,222,4.28732,6.50216,-2.21484,-3.5347,-0.875797,first sessions of a task
+repository and ask_type,0..4,explore,12447,371,42.9238,41.7144,1.20938,-1.30828,4.03399,first sessions of a task
+repository and ask_type,0..4,write,12447,371,2.06781,3.83052,-1.76271,-2.53812,-0.958137,first sessions of a task
+repository and ask_type,5..9,explore,12146,358,43.4227,39.4999,3.92284,1.09787,6.95872,first sessions of a task
+repository and ask_type,5..9,write,12146,358,3.42106,6.41768,-2.99662,-4.01291,-1.94744,first sessions of a task
+repository and ask_type,10..19,explore,11479,337,37.6782,32.2871,5.39106,2.82918,7.99116,first sessions of a task
+repository and ask_type,10..19,write,11479,337,5.72855,7.92519,-2.19664,-3.1066,-1.28269,first sessions of a task
+repository and ask_type,20..39,explore,10087,288,29.351,24.2463,5.10476,2.67394,7.34474,first sessions of a task
+repository and ask_type,20..39,write,10087,288,7.56272,9.97539,-2.41267,-3.39054,-1.45313,first sessions of a task

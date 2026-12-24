@@ -1,0 +1,31 @@
+scope,side,category,percent
+all repositories,human,Code Generation,24.6582
+all repositories,human,Debug & Analysis,22.8855
+all repositories,human,Version Control,19.2098
+all repositories,human,Infrastructure,25.2992
+all repositories,human,Other,7.94732
+all repositories,automated,Code Generation,9.99405
+all repositories,automated,Debug & Analysis,6.17192
+all repositories,automated,Version Control,61.8084
+all repositories,automated,Infrastructure,20.9845
+all repositories,automated,Other,1.04105
+github/gh-aw,human,Code Generation,24.4444
+github/gh-aw,human,Debug & Analysis,10.3955
+github/gh-aw,human,Version Control,31.3183
+github/gh-aw,human,Infrastructure,28.6252
+github/gh-aw,human,Other,5.21657
+github/gh-aw,automated,Code Generation,10.3705
+github/gh-aw,automated,Debug & Analysis,4.55084
+github/gh-aw,automated,Version Control,69.7006
+github/gh-aw,automated,Infrastructure,14.1939
+github/gh-aw,automated,Other,1.18423
+other repositories,human,Code Generation,24.7357
+other repositories,human,Debug & Analysis,27.4098
+other repositories,human,Version Control,14.8237
+other repositories,human,Infrastructure,24.0944
+other repositories,human,Other,8.93649
+other repositories,automated,Code Generation,7.25707
+other repositories,automated,Debug & Analysis,17.9582
+other repositories,automated,Version Control,4.42804
+other repositories,automated,Infrastructure,70.3567
+other repositories,automated,Other,0

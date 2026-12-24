@@ -1,0 +1,170 @@
+{
+ "distribution (Figure 5)": {
+  "Code Generation": {
+   "skills": 401.0,
+   "calls": 5858.0,
+   "sessions": 4391.0,
+   "repositories": 249.0,
+   "skills_%": 27.6361,
+   "calls_%": 22.992,
+   "calls_%_low": 20.2139,
+   "calls_%_high": 25.8471,
+   "sessions_%": 24.773,
+   "repositories_%": 41.157,
+   "all_calls_%": 20.6522,
+   "calls_per_skill": 14.6085,
+   "calls_per_session": 1.16767
+  },
+  "Debug & Analysis": {
+   "skills": 316.0,
+   "calls": 5409.0,
+   "sessions": 4460.0,
+   "repositories": 194.0,
+   "skills_%": 21.7781,
+   "calls_%": 16.6123,
+   "calls_%_low": 14.3612,
+   "calls_%_high": 19.142,
+   "sessions_%": 18.8997,
+   "repositories_%": 32.0661,
+   "all_calls_%": 19.0693,
+   "calls_per_skill": 17.1171,
+   "calls_per_session": 1.19747
+  },
+  "Version Control": {
+   "skills": 242.0,
+   "calls": 8310.0,
+   "sessions": 5821.0,
+   "repositories": 176.0,
+   "skills_%": 16.6782,
+   "calls_%": 16.0671,
+   "calls_%_low": 13.5257,
+   "calls_%_high": 18.6838,
+   "sessions_%": 17.8857,
+   "repositories_%": 29.0909,
+   "all_calls_%": 29.2967,
+   "calls_per_skill": 34.3388,
+   "calls_per_session": 1.16147
+  },
+  "Infrastructure": {
+   "skills": 314.0,
+   "calls": 6967.0,
+   "sessions": 6340.0,
+   "repositories": 311.0,
+   "skills_%": 21.6402,
+   "calls_%": 35.2581,
+   "calls_%_low": 31.7655,
+   "calls_%_high": 38.6726,
+   "sessions_%": 36.8601,
+   "repositories_%": 51.405,
+   "all_calls_%": 24.562,
+   "calls_per_skill": 22.1879,
+   "calls_per_session": 1.07987
+  },
+  "Other": {
+   "skills": 178.0,
+   "calls": 1821.0,
+   "sessions": 1312.0,
+   "repositories": 128.0,
+   "skills_%": 12.2674,
+   "calls_%": 9.07041,
+   "calls_%_low": 7.21197,
+   "calls_%_high": 10.9865,
+   "sessions_%": 10.1155,
+   "repositories_%": 21.157,
+   "all_calls_%": 6.41988,
+   "calls_per_skill": 10.2303,
+   "calls_per_session": 1.12358
+  }
+ },
+ "% of a repository's calls to Debug & Analysis, Version Control and Infrastructure": 67.9376,
+ "% of a repository's calls to Version Control and Infrastructure": 51.3252,
+ "built-in environment skill": {
+  "calls": 182,
+  "repositories where it is the only classified skill": 99
+ },
+ "without the built-in environment skill": {
+  "repositories": 506,
+  "calls": 28183,
+  "% of a repository's calls": {
+   "Code Generation": 27.5146,
+   "Debug & Analysis": 19.9432,
+   "Version Control": 19.2376,
+   "Infrastructure": 22.2949,
+   "Other": 11.0096
+  }
+ },
+ "merge-branch": {
+  "calls": 1359,
+  "first call": "2026-08-31"
+ },
+ "with merge-branch as Version Control": {
+  "repositories": 722,
+  "calls": 29724,
+  "% of a repository's calls": {
+   "Code Generation": 18.4622,
+   "Debug & Analysis": 13.2932,
+   "Version Control": 33.2826,
+   "Infrastructure": 27.7341,
+   "Other": 7.22796
+  }
+ },
+ "% of Version Control calls made in github/gh-aw": 69.639,
+ "without automated sessions": {
+  "% of all calls": {
+   "Code Generation": 23.9638,
+   "Debug & Analysis": 23.0766,
+   "Version Control": 19.195,
+   "Infrastructure": 25.6735,
+   "Other": 8.09112
+  },
+  "calls": {
+   "Code Generation": 5186,
+   "Debug & Analysis": 4994,
+   "Version Control": 4154,
+   "Infrastructure": 5556,
+   "Other": 1751
+  },
+  "calls per skill": {
+   "Code Generation": 12.965,
+   "Debug & Analysis": 16.0579,
+   "Version Control": 17.2365,
+   "Infrastructure": 17.865,
+   "Other": 9.83708
+  },
+  "change in the % of a repository's calls": {
+   "Code Generation": 0.213796,
+   "Debug & Analysis": -0.0439676,
+   "Version Control": 0.0279854,
+   "Infrastructure": -0.331748,
+   "Other": 0.133935
+  }
+ },
+ "Table 4: repositories with 50+ sessions": {
+  "repositories": 266,
+  "calls": 26433,
+  "% of a repository's calls": {
+   "Code Generation": 19.9098,
+   "Debug & Analysis": 17.954,
+   "Version Control": 14.0925,
+   "Infrastructure": 39.8219,
+   "Other": 8.22184
+  }
+ },
+ "sessions with several categories": {
+  "sessions": 2518,
+  "of": 18952,
+  "repositories": 149
+ },
+ "most common pairs of categories, sessions": {
+  "Code Generation + Debug & Analysis": 868,
+  "Debug & Analysis + Infrastructure": 772,
+  "Code Generation + Infrastructure": 744,
+  "Code Generation + Version Control": 456,
+  "Code Generation + Other": 402
+ },
+ "% of a repository's sessions with several categories": {
+  "all repositories": 7.09622,
+  "5+ sessions": 11.3173
+ },
+ "skills classified in all": 1857
+}

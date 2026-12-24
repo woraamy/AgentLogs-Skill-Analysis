@@ -1,0 +1,148 @@
+{
+ "all repositories": {
+  "skill sessions": 20710,
+  "% automated": 23.5538,
+  "sessions with an unclear starter": 1331,
+  "human": {
+   "sessions": 14501,
+   "repositories": 710,
+   "calls": 21941,
+   "distinct skills": 1385,
+   "% of calls to the top three skills": 21.5077,
+   "top three skills, % of calls": {
+    "agentic-workflows": 8.23117,
+    "code-review": 8.17192,
+    "merge-branch": 5.1046
+   },
+   "% of classified calls": {
+    "Code Generation": 24.6582,
+    "Debug & Analysis": 22.8855,
+    "Version Control": 19.2098,
+    "Infrastructure": 25.2992,
+    "Other": 7.94732
+   }
+  },
+  "automated": {
+   "sessions": 4878,
+   "repositories": 35,
+   "calls": 6963,
+   "distinct skills": 74,
+   "% of calls to the top three skills": 77.4235,
+   "top three skills, % of calls": {
+    "pr-finisher": 39.3365,
+    "copilot-review": 19.302,
+    "agentic-workflows": 18.785
+   },
+   "% of classified calls": {
+    "Code Generation": 9.99405,
+    "Debug & Analysis": 6.17192,
+    "Version Control": 61.8084,
+    "Infrastructure": 20.9845,
+    "Other": 1.04105
+   }
+  }
+ },
+ "github/gh-aw": {
+  "skill sessions": 8411,
+  "% automated": 49.6968,
+  "sessions with an unclear starter": 230,
+  "human": {
+   "sessions": 4001,
+   "repositories": 1,
+   "calls": 5481,
+   "distinct skills": 66,
+   "% of calls to the top three skills": 63.1089,
+   "top three skills, % of calls": {
+    "agentic-workflows": 25.5428,
+    "developer": 20.1423,
+    "pr-finisher": 17.4238
+   },
+   "% of classified calls": {
+    "Code Generation": 24.4444,
+    "Debug & Analysis": 10.3955,
+    "Version Control": 31.3183,
+    "Infrastructure": 28.6252,
+    "Other": 5.21657
+   }
+  },
+  "automated": {
+   "sessions": 4180,
+   "repositories": 1,
+   "calls": 6118,
+   "distinct skills": 32,
+   "% of calls to the top three skills": 80.2713,
+   "top three skills, % of calls": {
+    "pr-finisher": 44.7695,
+    "copilot-review": 21.968,
+    "agentic-workflows": 13.5338
+   },
+   "% of classified calls": {
+    "Code Generation": 10.3705,
+    "Debug & Analysis": 4.55084,
+    "Version Control": 69.7006,
+    "Infrastructure": 14.1939,
+    "Other": 1.18423
+   }
+  }
+ },
+ "other repositories": {
+  "skill sessions": 12299,
+  "% automated": 5.67526,
+  "sessions with an unclear starter": 1101,
+  "human": {
+   "sessions": 10500,
+   "repositories": 709,
+   "calls": 16460,
+   "distinct skills": 1329,
+   "% of calls to the top three skills": 20.2916,
+   "top three skills, % of calls": {
+    "code-review": 10.8931,
+    "merge-branch": 6.43985,
+    "coding-agent-workflow": 2.95869
+   },
+   "% of classified calls": {
+    "Code Generation": 24.7357,
+    "Debug & Analysis": 27.4098,
+    "Version Control": 14.8237,
+    "Infrastructure": 24.0944,
+    "Other": 8.93649
+   }
+  },
+  "automated": {
+   "sessions": 698,
+   "repositories": 34,
+   "calls": 845,
+   "distinct skills": 45,
+   "% of calls to the top three skills": 69.7041,
+   "top three skills, % of calls": {
+    "agentic-workflows": 56.8047,
+    "recompile-workflows": 7.57396,
+    "debugging-workflows": 5.32544
+   },
+   "% of classified calls": {
+    "Code Generation": 7.25707,
+    "Debug & Analysis": 17.9582,
+    "Version Control": 4.42804,
+    "Infrastructure": 70.3567,
+    "Other": 0.0
+   }
+  }
+ },
+ "repositories with five sessions of each": {
+  "repositories": 16,
+  "automated sessions use fewer skills in": 12,
+  "Wilcoxon p": 0.0105622,
+  "median difference in category shares, automated - human, %": {
+   "Code Generation": 0.0,
+   "Debug & Analysis": 0.0,
+   "Version Control": 0.0,
+   "Infrastructure": 0.0,
+   "Other": 0.0
+  }
+ },
+ "automated calls with the category mix of human-started sessions": {
+  "% of automated calls in gh-aw": 87.909,
+  "% Version Control, at least": 27.5316,
+  "at most": 39.6226
+ }
+}

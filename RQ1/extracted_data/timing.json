@@ -1,0 +1,197 @@
+{
+ "position of the first skill call, % of the session (median session of each repository)": {
+  "repositories": 335,
+  "median": 12.1212,
+  "median_ci": [
+   11.2933,
+   12.7099
+  ],
+  "q1": 7.17833,
+  "q3": 18.3142,
+  "mean": 16.3388,
+  "mean_ci": [
+   14.873,
+   17.9618
+  ]
+ },
+ "% of first skill calls in the first third": {
+  "repositories": 335,
+  "median": 88.6364,
+  "median_ci": [
+   85.7143,
+   90.0
+  ],
+  "q1": 71.4286,
+  "q3": 100.0,
+  "mean": 81.2066,
+  "mean_ci": [
+   78.8894,
+   83.4803
+  ]
+ },
+ "% of first skill calls before any work step": {
+  "repositories": 335,
+  "median": 80.0,
+  "median_ci": [
+   75.0,
+   83.3333
+  ],
+  "q1": 59.2308,
+  "q3": 92.6786,
+  "mean": 72.3402,
+  "mean_ci": [
+   69.7786,
+   74.9919
+  ]
+ },
+ "% of first skill calls before any work step, repositories with 50+ sessions": {
+  "repositories": 194,
+  "median": 75.0,
+  "median_ci": [
+   70.5882,
+   79.6226
+  ],
+  "q1": 57.1429,
+  "q3": 89.1141,
+  "mean": 70.0549,
+  "mean_ci": [
+   66.6414,
+   73.3638
+  ]
+ },
+ "% of skill calls in the last third": {
+  "repositories": 335,
+  "median": 4.05405,
+  "median_ci": [
+   1.49254,
+   5.71429
+  ],
+  "q1": 0.0,
+  "q3": 13.6111,
+  "mean": 9.67823,
+  "mean_ci": [
+   8.23493,
+   11.2735
+  ]
+ },
+ "% of first skill calls in the first third, by session length": {
+  "<100": {
+   "repositories": 141,
+   "median": 87.5,
+   "median_ci": [
+    77.7778,
+    91.6667
+   ],
+   "q1": 60.0,
+   "q3": 100.0,
+   "mean": 76.1667,
+   "mean_ci": [
+    71.4548,
+    80.5734
+   ]
+  },
+  "100-499": {
+   "repositories": 243,
+   "median": 93.3333,
+   "median_ci": [
+    88.764,
+    95.614
+   ],
+   "q1": 77.2222,
+   "q3": 100.0,
+   "mean": 83.508,
+   "mean_ci": [
+    80.5768,
+    86.2892
+   ]
+  },
+  "500-999": {
+   "repositories": 31,
+   "median": 90.0,
+   "median_ci": [
+    83.3333,
+    100.0
+   ],
+   "q1": 67.7083,
+   "q3": 100.0,
+   "mean": 81.259,
+   "mean_ci": [
+    73.6532,
+    88.5265
+   ]
+  },
+  "1000+": {
+   "repositories": 9,
+   "median": 100.0,
+   "median_ci": [
+    57.1429,
+    100.0
+   ],
+   "q1": 84.2105,
+   "q3": 100.0,
+   "mean": 86.9902,
+   "mean_ci": [
+    73.5685,
+    97.5824
+   ]
+  }
+ },
+ "nearest tool, % of skill calls": {
+  "after": {
+   "bash": 32.6197,
+   "view": 18.5951,
+   "report_progress": 14.1177,
+   "search_code_subagent": 5.00691,
+   "report_intent": 4.49274,
+   "skill": 3.90541
+  },
+  "before": {
+   "run_setup": 65.4049,
+   "bash": 11.0056,
+   "view": 4.70221,
+   "skill": 4.29359,
+   "report_progress": 3.49192,
+   "report_intent": 1.34912
+  }
+ },
+ "repositories with built-in or plugin skills only": {
+  "skill calls": 675,
+  "calls to merge-branch": 483,
+  "% of skill sessions with a single call": 96.5625,
+  "% of these single-call sessions labelled dev_operation": 79.7735
+ },
+ "% of entries in skill sessions without a timestamp": 34.1114,
+ "other tool calls per session": {
+  "skill sessions (median session of each repository)": {
+   "repositories": 335,
+   "median": 44.5,
+   "median_ci": [
+    41.0,
+    47.5
+   ],
+   "q1": 32.0,
+   "q3": 62.5,
+   "mean": 53.997,
+   "mean_ci": [
+    50.2026,
+    58.0067
+   ]
+  },
+  "non-skill sessions (median session of each repository)": {
+   "repositories": 335,
+   "median": 24.5,
+   "median_ci": [
+    23.5,
+    26.0
+   ],
+   "q1": 18.0,
+   "q3": 31.5,
+   "mean": 26.6866,
+   "mean_ci": [
+    25.0816,
+    28.3318
+   ]
+  },
+  "Spearman, skill calls and other tool calls within skill sessions": 0.221107
+ }
+}

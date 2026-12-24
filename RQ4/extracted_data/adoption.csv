@@ -1,0 +1,15 @@
+scenario,outcome,tasks_after,repositories,measure,estimate,low,high
+main (90-day windows),log_tokens,all tasks,205,ratio,1.08153,1.00331,1.17031
+main (90-day windows),log_tokens,non-skill tasks,179,ratio,0.938113,0.867984,1.01673
+placebo date 90 days earlier,log_tokens,all tasks,132,ratio,0.973688,0.897802,1.06343
+placebo date 90 days earlier,log_tokens,non-skill tasks,131,ratio,0.974359,0.8948,1.06406
+developer-directed tasks,log_tokens,all tasks,204,ratio,1.07736,0.997897,1.16449
+developer-directed tasks,log_tokens,non-skill tasks,177,ratio,0.933683,0.860653,1.00773
+60-day windows,log_tokens,all tasks,184,ratio,1.038,0.954629,1.1229
+60-day windows,log_tokens,non-skill tasks,161,ratio,0.903727,0.826095,0.985789
+120-day windows,log_tokens,all tasks,216,ratio,1.05693,0.983415,1.13424
+120-day windows,log_tokens,non-skill tasks,189,ratio,0.921188,0.857337,0.991848
+control: never and not yet adopted,log_tokens,all tasks,205,ratio,1.08355,1.00506,1.17216
+control: never and not yet adopted,log_tokens,non-skill tasks,179,ratio,0.940094,0.869603,1.01884
+control: later adopters only,log_tokens,all tasks,129,ratio,1.16869,1.06051,1.28988
+control: later adopters only,log_tokens,non-skill tasks,116,ratio,1.05411,0.954128,1.16806

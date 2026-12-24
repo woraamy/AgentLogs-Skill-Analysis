@@ -1,0 +1,86 @@
+{
+ "sessions": 18949,
+ "% of skill sessions that use the category, all request types": {
+  "Code Generation": 24.773,
+  "Debug & Analysis": 18.9008,
+  "Version Control": 17.8857,
+  "Infrastructure": 36.86,
+  "Other": 10.1155
+ },
+ "clear lifts (95% interval excludes 1)": {
+  "code_creation, Code Generation": {
+   "lift": 1.22061,
+   "%": 38.6088
+  },
+  "code_unspecified, Infrastructure": {
+   "lift": 1.21615,
+   "%": 37.3719
+  },
+  "failure_log, Version Control": {
+   "lift": 0.700213,
+   "%": 10.8297
+  },
+  "failure_log, Infrastructure": {
+   "lift": 1.18904,
+   "%": 47.6557
+  },
+  "failure_log, Other": {
+   "lift": 0.723616,
+   "%": 5.92648
+  },
+  "failure_symptom, Debug & Analysis": {
+   "lift": 1.16916,
+   "%": 28.6808
+  },
+  "failure_symptom, Version Control": {
+   "lift": 0.791836,
+   "%": 14.0645
+  },
+  "failure_symptom, Other": {
+   "lift": 0.731744,
+   "%": 7.46094
+  },
+  "question_plan, Code Generation": {
+   "lift": 0.783046,
+   "%": 21.3046
+  },
+  "question_plan, Other": {
+   "lift": 1.29554,
+   "%": 18.8791
+  },
+  "question_general, Version Control": {
+   "lift": 0.138142,
+   "%": 1.66667
+  },
+  "review_code, Debug & Analysis": {
+   "lift": 1.20122,
+   "%": 35.7173
+  },
+  "review_code, Infrastructure": {
+   "lift": 0.836215,
+   "%": 22.6984
+  },
+  "documentation, Debug & Analysis": {
+   "lift": 0.733566,
+   "%": 12.4624
+  },
+  "documentation, Infrastructure": {
+   "lift": 0.902787,
+   "%": 32.2094
+  },
+  "documentation, Other": {
+   "lift": 1.40678,
+   "%": 22.876
+  },
+  "dev_operation, Code Generation": {
+   "lift": 0.850434,
+   "%": 19.5586
+  },
+  "dev_operation, Version Control": {
+   "lift": 1.10567,
+   "%": 25.6887
+  }
+ },
+ "sessions of question_general": 55,
+ "lift of failure_log and Debug & Analysis": 0.987587
+}

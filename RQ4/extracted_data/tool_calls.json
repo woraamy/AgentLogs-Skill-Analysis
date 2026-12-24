@@ -1,0 +1,1108 @@
+{
+ "all sessions": {
+  "tool calls": {
+   "repositories": 318,
+   "units": [
+    19688,
+    66041
+   ],
+   "medians": [
+    45.0,
+    25.0
+   ],
+   "means": [
+    54.4245,
+    27.1038
+   ],
+   "ratio": 1.96316,
+   "ci": [
+    1.82839,
+    2.10407
+   ],
+   "p": 8.23584e-45,
+   "repositories_higher_%": 89.6226,
+   "repositories_lower_%": 9.43396
+  },
+  "tool calls with setup and skill calls": {
+   "repositories": 318,
+   "units": [
+    19688,
+    66040
+   ],
+   "medians": [
+    53.5,
+    30.5
+   ],
+   "means": [
+    62.555,
+    33.055
+   ],
+   "ratio": 1.82027,
+   "ci": [
+    1.71637,
+    1.92433
+   ],
+   "p": 1.53178e-46,
+   "repositories_higher_%": 90.566,
+   "repositories_lower_%": 8.80503
+  },
+  "exploration calls": {
+   "repositories": 318,
+   "units": [
+    19688,
+    66041
+   ],
+   "medians": [
+    11.0,
+    5.0
+   ],
+   "means": [
+    16.9057,
+    6.12421
+   ],
+   "ratio": 2.26866,
+   "ci": [
+    2.04786,
+    2.50493
+   ],
+   "p": 4.95425e-35,
+   "repositories_higher_%": 83.6478,
+   "repositories_lower_%": 12.2642
+  },
+  "execution calls": {
+   "repositories": 318,
+   "units": [
+    19688,
+    66041
+   ],
+   "medians": [
+    17.0,
+    9.0
+   ],
+   "means": [
+    21.2862,
+    10.2138
+   ],
+   "ratio": 1.93674,
+   "ci": [
+    1.80148,
+    2.10411
+   ],
+   "p": 1.44271e-40,
+   "repositories_higher_%": 86.478,
+   "repositories_lower_%": 11.9497
+  },
+  "writing calls": {
+   "repositories": 318,
+   "units": [
+    19688,
+    66041
+   ],
+   "medians": [
+    2.0,
+    1.0
+   ],
+   "means": [
+    3.08019,
+    1.65409
+   ],
+   "ratio": 1.38383,
+   "ci": [
+    1.28086,
+    1.49219
+   ],
+   "p": 7.45237e-14,
+   "repositories_higher_%": 53.7736,
+   "repositories_lower_%": 19.1824
+  },
+  "exploration calls per writing call": {
+   "repositories": 256,
+   "units": [
+    14847,
+    46061
+   ],
+   "medians": [
+    4.225,
+    2.16667
+   ],
+   "means": [
+    5.10334,
+    2.61874
+   ],
+   "ratio": 1.53185,
+   "ci": [
+    1.4375,
+    1.63202
+   ],
+   "p": 4.11871e-26,
+   "repositories_higher_%": 80.8594,
+   "repositories_lower_%": 18.3594
+  },
+  "output tokens per tool call": {
+   "repositories": 167,
+   "units": [
+    5055,
+    27758
+   ],
+   "medians": [
+    270.558,
+    278.807
+   ],
+   "means": [
+    291.963,
+    286.792
+   ],
+   "ratio": 1.01004,
+   "ci": [
+    0.97591,
+    1.0465
+   ],
+   "p": 0.880599,
+   "repositories_higher_%": 49.1018,
+   "repositories_lower_%": 50.8982
+  },
+  "output tokens after controls, holding fixed": {
+   "nothing": {
+    "repositories": 168,
+    "units": 33278,
+    "ratio": 2.23614,
+    "ci": [
+     2.05212,
+     2.43667
+    ],
+    "p": 2.42362e-75,
+    "log_ratio": 0.804752,
+    "% of the gap accounted for": 0.0
+   },
+   "tool calls": {
+    "repositories": 168,
+    "units": 33278,
+    "ratio": 1.04616,
+    "ci": [
+     1.01141,
+     1.08211
+    ],
+    "p": 0.00884631,
+    "log_ratio": 0.045125,
+    "% of the gap accounted for": 94.3927
+   },
+   "exploration calls": {
+    "repositories": 168,
+    "units": 33278,
+    "ratio": 1.39356,
+    "ci": [
+     1.29842,
+     1.49568
+    ],
+    "p": 3.64971e-20,
+    "log_ratio": 0.331862,
+    "% of the gap accounted for": 58.7622
+   },
+   "execution calls": {
+    "repositories": 168,
+    "units": 33278,
+    "ratio": 1.29886,
+    "ci": [
+     1.23028,
+     1.37126
+    ],
+    "p": 3.44149e-21,
+    "log_ratio": 0.261484,
+    "% of the gap accounted for": 67.5075
+   },
+   "tool calls and exploration calls": {
+    "repositories": 168,
+    "units": 33278,
+    "ratio": 1.0411,
+    "ci": [
+     1.00673,
+     1.07664
+    ],
+    "p": 0.0186887,
+    "log_ratio": 0.0402744,
+    "% of the gap accounted for": 94.9954
+   }
+  },
+  "% of tool calls around the skill load, matched on repository": {
+   "explore, 10 calls before": {
+    "skill": 28.4819,
+    "matched": 35.1638,
+    "difference": -6.68199,
+    "ci": [
+     -9.27946,
+     -4.11301
+    ]
+   },
+   "write, 10 calls before": {
+    "skill": 4.78137,
+    "matched": 6.14165,
+    "difference": -1.36028,
+    "ci": [
+     -2.30334,
+     -0.375475
+    ]
+   },
+   "explore, 20 calls after": {
+    "skill": 35.6463,
+    "matched": 32.3346,
+    "difference": 3.31175,
+    "ci": [
+     1.62851,
+     4.95848
+    ]
+   },
+   "write, 20 calls after": {
+    "skill": 4.57642,
+    "matched": 7.13474,
+    "difference": -2.55832,
+    "ci": [
+     -3.04649,
+     -2.0782
+    ]
+   },
+   "explore, -20..-11": {
+    "skill": 39.252,
+    "matched": 38.5746,
+    "difference": 0.67738,
+    "ci": [
+     -2.79023,
+     3.8749
+    ]
+   },
+   "write, -20..-11": {
+    "skill": 5.46301,
+    "matched": 6.19801,
+    "difference": -0.734992,
+    "ci": [
+     -1.89686,
+     0.546559
+    ]
+   },
+   "explore, -10..-6": {
+    "skill": 34.154,
+    "matched": 36.3299,
+    "difference": -2.17583,
+    "ci": [
+     -5.47302,
+     1.08165
+    ]
+   },
+   "write, -10..-6": {
+    "skill": 6.81492,
+    "matched": 7.26113,
+    "difference": -0.446209,
+    "ci": [
+     -2.02335,
+     1.26198
+    ]
+   },
+   "explore, -5..-1": {
+    "skill": 27.7323,
+    "matched": 34.0424,
+    "difference": -6.31006,
+    "ci": [
+     -9.11279,
+     -3.55967
+    ]
+   },
+   "write, -5..-1": {
+    "skill": 4.60797,
+    "matched": 6.79991,
+    "difference": -2.19194,
+    "ci": [
+     -3.20968,
+     -1.10081
+    ]
+   },
+   "explore, 0..4": {
+    "skill": 36.9056,
+    "matched": 36.6972,
+    "difference": 0.208414,
+    "ci": [
+     -1.86685,
+     2.28733
+    ]
+   },
+   "write, 0..4": {
+    "skill": 1.97384,
+    "matched": 4.49406,
+    "difference": -2.52021,
+    "ci": [
+     -3.0088,
+     -2.03029
+    ]
+   },
+   "explore, 5..9": {
+    "skill": 38.9064,
+    "matched": 35.2253,
+    "difference": 3.68113,
+    "ci": [
+     1.35774,
+     5.86701
+    ]
+   },
+   "write, 5..9": {
+    "skill": 4.47176,
+    "matched": 7.32087,
+    "difference": -2.8491,
+    "ci": [
+     -3.60745,
+     -2.10039
+    ]
+   },
+   "explore, 10..19": {
+    "skill": 34.0043,
+    "matched": 29.3445,
+    "difference": 4.65981,
+    "ci": [
+     2.69382,
+     6.70399
+    ]
+   },
+   "write, 10..19": {
+    "skill": 5.57061,
+    "matched": 8.25565,
+    "difference": -2.68505,
+    "ci": [
+     -3.32831,
+     -2.00711
+    ]
+   },
+   "explore, 20..39": {
+    "skill": 27.467,
+    "matched": 22.4569,
+    "difference": 5.01005,
+    "ci": [
+     3.28889,
+     6.75122
+    ]
+   },
+   "write, 20..39": {
+    "skill": 6.75051,
+    "matched": 9.08688,
+    "difference": -2.33636,
+    "ci": [
+     -3.08973,
+     -1.54129
+    ]
+   }
+  },
+  "% of tool calls around the skill load, matched on repository and ask_type": {
+   "explore, 10 calls before": {
+    "skill": 32.3191,
+    "matched": 36.3915,
+    "difference": -4.07245,
+    "ci": [
+     -7.24088,
+     -1.15845
+    ]
+   },
+   "write, 10 calls before": {
+    "skill": 4.97971,
+    "matched": 6.98584,
+    "difference": -2.00614,
+    "ci": [
+     -2.90476,
+     -0.982768
+    ]
+   },
+   "explore, 20 calls after": {
+    "skill": 38.582,
+    "matched": 31.9024,
+    "difference": 6.6796,
+    "ci": [
+     4.83741,
+     8.64138
+    ]
+   },
+   "write, 20 calls after": {
+    "skill": 4.7824,
+    "matched": 8.23638,
+    "difference": -3.45398,
+    "ci": [
+     -4.03463,
+     -2.87663
+    ]
+   },
+   "explore, -20..-11": {
+    "skill": 42.3705,
+    "matched": 39.0975,
+    "difference": 3.27306,
+    "ci": [
+     -0.68544,
+     6.9398
+    ]
+   },
+   "write, -20..-11": {
+    "skill": 5.49647,
+    "matched": 6.43725,
+    "difference": -0.940772,
+    "ci": [
+     -2.27464,
+     0.595592
+    ]
+   },
+   "explore, -10..-6": {
+    "skill": 36.4718,
+    "matched": 37.4014,
+    "difference": -0.929614,
+    "ci": [
+     -4.54895,
+     2.84402
+    ]
+   },
+   "write, -10..-6": {
+    "skill": 6.67013,
+    "matched": 7.67737,
+    "difference": -1.00724,
+    "ci": [
+     -2.63958,
+     0.685355
+    ]
+   },
+   "explore, -5..-1": {
+    "skill": 31.3153,
+    "matched": 34.8756,
+    "difference": -3.5603,
+    "ci": [
+     -7.02557,
+     -0.368808
+    ]
+   },
+   "write, -5..-1": {
+    "skill": 4.81307,
+    "matched": 7.77703,
+    "difference": -2.96396,
+    "ci": [
+     -4.1041,
+     -1.75688
+    ]
+   },
+   "explore, 0..4": {
+    "skill": 42.0663,
+    "matched": 37.6448,
+    "difference": 4.42148,
+    "ci": [
+     2.18026,
+     6.61355
+    ]
+   },
+   "write, 0..4": {
+    "skill": 2.11321,
+    "matched": 5.08148,
+    "difference": -2.96827,
+    "ci": [
+     -3.53945,
+     -2.34444
+    ]
+   },
+   "explore, 5..9": {
+    "skill": 41.4284,
+    "matched": 34.6983,
+    "difference": 6.73014,
+    "ci": [
+     4.32138,
+     9.26613
+    ]
+   },
+   "write, 5..9": {
+    "skill": 4.07881,
+    "matched": 8.41205,
+    "difference": -4.33324,
+    "ci": [
+     -5.28131,
+     -3.30189
+    ]
+   },
+   "explore, 10..19": {
+    "skill": 36.1339,
+    "matched": 28.1606,
+    "difference": 7.97324,
+    "ci": [
+     5.5469,
+     10.3228
+    ]
+   },
+   "write, 10..19": {
+    "skill": 6.01402,
+    "matched": 9.27849,
+    "difference": -3.26447,
+    "ci": [
+     -4.1531,
+     -2.4087
+    ]
+   },
+   "explore, 20..39": {
+    "skill": 28.9723,
+    "matched": 21.6074,
+    "difference": 7.36492,
+    "ci": [
+     5.50806,
+     9.34678
+    ]
+   },
+   "write, 20..39": {
+    "skill": 7.45408,
+    "matched": 10.0577,
+    "difference": -2.60357,
+    "ci": [
+     -3.47907,
+     -1.66192
+    ]
+   }
+  }
+ },
+ "first sessions of a task": {
+  "tool calls": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34495
+   ],
+   "medians": [
+    46.75,
+    32.0
+   ],
+   "means": [
+    56.244,
+    35.5262
+   ],
+   "ratio": 1.57731,
+   "ci": [
+    1.4587,
+    1.71003
+   ],
+   "p": 1.51246e-25,
+   "repositories_higher_%": 79.4355,
+   "repositories_lower_%": 19.3548
+  },
+  "tool calls with setup and skill calls": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34494
+   ],
+   "medians": [
+    54.25,
+    38.0
+   ],
+   "means": [
+    64.6694,
+    41.7298
+   ],
+   "ratio": 1.50977,
+   "ci": [
+    1.41856,
+    1.60662
+   ],
+   "p": 5.26108e-28,
+   "repositories_higher_%": 80.6452,
+   "repositories_lower_%": 18.1452
+  },
+  "exploration calls": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34495
+   ],
+   "medians": [
+    12.0,
+    7.25
+   ],
+   "means": [
+    18.371,
+    9.75403
+   ],
+   "ratio": 1.65795,
+   "ci": [
+    1.48547,
+    1.85064
+   ],
+   "p": 9.29289e-17,
+   "repositories_higher_%": 75.4032,
+   "repositories_lower_%": 21.7742
+  },
+  "execution calls": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34495
+   ],
+   "medians": [
+    18.0,
+    12.0
+   ],
+   "means": [
+    21.5444,
+    13.2036
+   ],
+   "ratio": 1.57437,
+   "ci": [
+    1.44535,
+    1.72276
+   ],
+   "p": 4.79677e-21,
+   "repositories_higher_%": 75.8065,
+   "repositories_lower_%": 20.5645
+  },
+  "writing calls": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34495
+   ],
+   "medians": [
+    2.0,
+    2.0
+   ],
+   "means": [
+    3.00202,
+    2.23185
+   ],
+   "ratio": 1.16699,
+   "ci": [
+    1.07646,
+    1.26758
+   ],
+   "p": 0.000507713,
+   "repositories_higher_%": 47.1774,
+   "repositories_lower_%": 29.4355
+  },
+  "exploration calls per writing call": {
+   "repositories": 197,
+   "units": [
+    10938,
+    26302
+   ],
+   "medians": [
+    4.5,
+    2.84524
+   ],
+   "means": [
+    5.6538,
+    3.30824
+   ],
+   "ratio": 1.38884,
+   "ci": [
+    1.27735,
+    1.50731
+   ],
+   "p": 3.83105e-13,
+   "repositories_higher_%": 71.5736,
+   "repositories_lower_%": 26.9036
+  },
+  "output tokens per tool call": {
+   "repositories": 121,
+   "units": [
+    3300,
+    12564
+   ],
+   "medians": [
+    269.938,
+    271.821
+   ],
+   "means": [
+    292.588,
+    280.997
+   ],
+   "ratio": 1.02768,
+   "ci": [
+    0.979719,
+    1.0777
+   ],
+   "p": 0.272199,
+   "repositories_higher_%": 54.5455,
+   "repositories_lower_%": 45.4545
+  },
+  "output tokens after controls, holding fixed": {
+   "nothing": {
+    "repositories": 121,
+    "units": 15960,
+    "ratio": 1.69439,
+    "ci": [
+     1.51619,
+     1.89353
+    ],
+    "p": 1.38835e-20,
+    "log_ratio": 0.527322,
+    "% of the gap accounted for": 0.0
+   },
+   "tool calls": {
+    "repositories": 121,
+    "units": 15960,
+    "ratio": 1.03464,
+    "ci": [
+     0.999205,
+     1.07134
+    ],
+    "p": 0.0554554,
+    "log_ratio": 0.0340557,
+    "% of the gap accounted for": 93.5418
+   },
+   "exploration calls": {
+    "repositories": 121,
+    "units": 15960,
+    "ratio": 1.43102,
+    "ci": [
+     1.3053,
+     1.56885
+    ],
+    "p": 2.19187e-14,
+    "log_ratio": 0.358388,
+    "% of the gap accounted for": 32.0362
+   },
+   "execution calls": {
+    "repositories": 121,
+    "units": 15960,
+    "ratio": 1.12754,
+    "ci": [
+     1.0581,
+     1.20155
+    ],
+    "p": 0.000214545,
+    "log_ratio": 0.120042,
+    "% of the gap accounted for": 77.2355
+   },
+   "tool calls and exploration calls": {
+    "repositories": 121,
+    "units": 15960,
+    "ratio": 1.03693,
+    "ci": [
+     1.00146,
+     1.07366
+    ],
+    "p": 0.0411111,
+    "log_ratio": 0.0362691,
+    "% of the gap accounted for": 93.122
+   }
+  },
+  "% of tool calls around the skill load, matched on repository": {
+   "explore, 10 calls before": {
+    "skill": 30.4687,
+    "matched": 38.2848,
+    "difference": -7.81612,
+    "ci": [
+     -10.7809,
+     -4.84564
+    ]
+   },
+   "write, 10 calls before": {
+    "skill": 5.08271,
+    "matched": 5.40286,
+    "difference": -0.320153,
+    "ci": [
+     -1.48338,
+     0.930218
+    ]
+   },
+   "explore, 20 calls after": {
+    "skill": 37.9402,
+    "matched": 36.9677,
+    "difference": 0.972479,
+    "ci": [
+     -1.05874,
+     2.86233
+    ]
+   },
+   "write, 20 calls after": {
+    "skill": 4.1223,
+    "matched": 6.16582,
+    "difference": -2.04352,
+    "ci": [
+     -2.53236,
+     -1.55374
+    ]
+   },
+   "explore, -20..-11": {
+    "skill": 44.698,
+    "matched": 42.0247,
+    "difference": 2.67337,
+    "ci": [
+     -1.32594,
+     6.34741
+    ]
+   },
+   "write, -20..-11": {
+    "skill": 5.82384,
+    "matched": 5.63061,
+    "difference": 0.193234,
+    "ci": [
+     -1.26217,
+     1.71984
+    ]
+   },
+   "explore, -10..-6": {
+    "skill": 36.3615,
+    "matched": 39.8312,
+    "difference": -3.46968,
+    "ci": [
+     -7.15272,
+     0.175995
+    ]
+   },
+   "write, -10..-6": {
+    "skill": 7.40605,
+    "matched": 6.37208,
+    "difference": 1.03397,
+    "ci": [
+     -0.922341,
+     3.05667
+    ]
+   },
+   "explore, -5..-1": {
+    "skill": 29.3961,
+    "matched": 36.9691,
+    "difference": -7.57299,
+    "ci": [
+     -10.6962,
+     -4.34448
+    ]
+   },
+   "write, -5..-1": {
+    "skill": 4.86375,
+    "matched": 6.24053,
+    "difference": -1.37678,
+    "ci": [
+     -2.59971,
+     -0.0183191
+    ]
+   },
+   "explore, 0..4": {
+    "skill": 39.6105,
+    "matched": 41.3124,
+    "difference": -1.70191,
+    "ci": [
+     -3.96982,
+     0.591443
+    ]
+   },
+   "write, 0..4": {
+    "skill": 1.59565,
+    "matched": 3.58516,
+    "difference": -1.98951,
+    "ci": [
+     -2.50333,
+     -1.47933
+    ]
+   },
+   "explore, 5..9": {
+    "skill": 42.0937,
+    "matched": 40.1855,
+    "difference": 1.90818,
+    "ci": [
+     -0.618866,
+     4.34688
+    ]
+   },
+   "write, 5..9": {
+    "skill": 3.53054,
+    "matched": 5.82321,
+    "difference": -2.29267,
+    "ci": [
+     -2.9943,
+     -1.59032
+    ]
+   },
+   "explore, 10..19": {
+    "skill": 36.598,
+    "matched": 33.9478,
+    "difference": 2.65027,
+    "ci": [
+     0.166071,
+     5.09797
+    ]
+   },
+   "write, 10..19": {
+    "skill": 5.10527,
+    "matched": 7.23971,
+    "difference": -2.13445,
+    "ci": [
+     -2.82014,
+     -1.48874
+    ]
+   },
+   "explore, 20..39": {
+    "skill": 28.3983,
+    "matched": 25.0938,
+    "difference": 3.30452,
+    "ci": [
+     1.26513,
+     5.2975
+    ]
+   },
+   "write, 20..39": {
+    "skill": 6.61617,
+    "matched": 8.90247,
+    "difference": -2.28631,
+    "ci": [
+     -3.02277,
+     -1.46822
+    ]
+   }
+  },
+  "% of tool calls around the skill load, matched on repository and ask_type": {
+   "explore, 10 calls before": {
+    "skill": 33.6513,
+    "matched": 40.1808,
+    "difference": -6.52952,
+    "ci": [
+     -10.0464,
+     -3.05459
+    ]
+   },
+   "write, 10 calls before": {
+    "skill": 4.49095,
+    "matched": 5.59483,
+    "difference": -1.10389,
+    "ci": [
+     -2.22793,
+     -6.15546e-05
+    ]
+   },
+   "explore, 20 calls after": {
+    "skill": 39.579,
+    "matched": 35.8569,
+    "difference": 3.72209,
+    "ci": [
+     1.57298,
+     5.95633
+    ]
+   },
+   "write, 20 calls after": {
+    "skill": 4.31161,
+    "matched": 6.84188,
+    "difference": -2.53027,
+    "ci": [
+     -3.26283,
+     -1.83543
+    ]
+   },
+   "explore, -20..-11": {
+    "skill": 46.2125,
+    "matched": 41.7136,
+    "difference": 4.49885,
+    "ci": [
+     0.060418,
+     8.70868
+    ]
+   },
+   "write, -20..-11": {
+    "skill": 5.57731,
+    "matched": 5.12781,
+    "difference": 0.449501,
+    "ci": [
+     -1.23413,
+     2.31356
+    ]
+   },
+   "explore, -10..-6": {
+    "skill": 38.0249,
+    "matched": 39.844,
+    "difference": -1.81911,
+    "ci": [
+     -5.86755,
+     2.12951
+    ]
+   },
+   "write, -10..-6": {
+    "skill": 6.46083,
+    "matched": 6.31061,
+    "difference": 0.150221,
+    "ci": [
+     -1.78871,
+     2.27592
+    ]
+   },
+   "explore, -5..-1": {
+    "skill": 32.5862,
+    "matched": 38.7327,
+    "difference": -6.14649,
+    "ci": [
+     -9.91106,
+     -2.34481
+    ]
+   },
+   "write, -5..-1": {
+    "skill": 4.28732,
+    "matched": 6.50216,
+    "difference": -2.21484,
+    "ci": [
+     -3.5347,
+     -0.875797
+    ]
+   },
+   "explore, 0..4": {
+    "skill": 42.9238,
+    "matched": 41.7144,
+    "difference": 1.20938,
+    "ci": [
+     -1.30828,
+     4.03399
+    ]
+   },
+   "write, 0..4": {
+    "skill": 2.06781,
+    "matched": 3.83052,
+    "difference": -1.76271,
+    "ci": [
+     -2.53812,
+     -0.958137
+    ]
+   },
+   "explore, 5..9": {
+    "skill": 43.4227,
+    "matched": 39.4999,
+    "difference": 3.92284,
+    "ci": [
+     1.09787,
+     6.95872
+    ]
+   },
+   "write, 5..9": {
+    "skill": 3.42106,
+    "matched": 6.41768,
+    "difference": -2.99662,
+    "ci": [
+     -4.01291,
+     -1.94744
+    ]
+   },
+   "explore, 10..19": {
+    "skill": 37.6782,
+    "matched": 32.2871,
+    "difference": 5.39106,
+    "ci": [
+     2.82918,
+     7.99116
+    ]
+   },
+   "write, 10..19": {
+    "skill": 5.72855,
+    "matched": 7.92519,
+    "difference": -2.19664,
+    "ci": [
+     -3.1066,
+     -1.28269
+    ]
+   },
+   "explore, 20..39": {
+    "skill": 29.351,
+    "matched": 24.2463,
+    "difference": 5.10476,
+    "ci": [
+     2.67394,
+     7.34474
+    ]
+   },
+   "write, 20..39": {
+    "skill": 7.56272,
+    "matched": 9.97539,
+    "difference": -2.41267,
+    "ci": [
+     -3.39054,
+     -1.45313
+    ]
+   }
+  }
+ }
+}

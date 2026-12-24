@@ -1,0 +1,988 @@
+{
+ "sessions that use the category, against non-skill sessions of the same repositories": {
+  "Code Generation": {
+   "output tokens": {
+    "repositories": 58,
+    "units": [
+     947,
+     17579
+    ],
+    "medians": [
+     17612.0,
+     6909.25
+    ],
+    "means": [
+     21969.5,
+     7413.21
+    ],
+    "ratio": 2.97377,
+    "ci": [
+     2.54919,
+     3.50568
+    ],
+    "p": 5.05244e-11,
+    "repositories_higher_%": 96.5517,
+    "repositories_lower_%": 3.44828
+   },
+   "output tokens, Cliff's delta": {
+    "repositories": 58,
+    "mean": 0.549202,
+    "ci": [
+     0.490177,
+     0.607665
+    ]
+   },
+   "output tokens per tool call": {
+    "repositories": 58,
+    "units": [
+     942,
+     17356
+    ],
+    "medians": [
+     281.996,
+     271.228
+    ],
+    "means": [
+     293.713,
+     285.368
+    ],
+    "ratio": 1.02086,
+    "ci": [
+     0.950704,
+     1.10323
+    ],
+    "p": 0.678716,
+    "repositories_higher_%": 55.1724,
+    "repositories_lower_%": 44.8276
+   }
+  },
+  "Debug & Analysis": {
+   "output tokens": {
+    "repositories": 39,
+    "units": [
+     1780,
+     14362
+    ],
+    "medians": [
+     14448.0,
+     7231.0
+    ],
+    "means": [
+     19356.1,
+     9998.86
+    ],
+    "ratio": 2.11036,
+    "ci": [
+     1.74157,
+     2.56186
+    ],
+    "p": 1.35515e-08,
+    "repositories_higher_%": 89.7436,
+    "repositories_lower_%": 10.2564
+   },
+   "output tokens, Cliff's delta": {
+    "repositories": 39,
+    "mean": 0.421869,
+    "ci": [
+     0.334784,
+     0.506023
+    ]
+   },
+   "output tokens per tool call": {
+    "repositories": 39,
+    "units": [
+     1778,
+     14207
+    ],
+    "medians": [
+     268.124,
+     272.096
+    ],
+    "means": [
+     279.064,
+     281.131
+    ],
+    "ratio": 0.976028,
+    "ci": [
+     0.907541,
+     1.04882
+    ],
+    "p": 0.379637,
+    "repositories_higher_%": 38.4615,
+    "repositories_lower_%": 61.5385
+   }
+  },
+  "Version Control": {
+   "output tokens": {
+    "repositories": 35,
+    "units": [
+     850,
+     4797
+    ],
+    "medians": [
+     12274.0,
+     6909.0
+    ],
+    "means": [
+     15887.0,
+     7350.09
+    ],
+    "ratio": 2.05209,
+    "ci": [
+     1.57701,
+     2.75757
+    ],
+    "p": 8.7145e-06,
+    "repositories_higher_%": 77.1429,
+    "repositories_lower_%": 22.8571
+   },
+   "output tokens, Cliff's delta": {
+    "repositories": 35,
+    "mean": 0.336869,
+    "ci": [
+     0.223585,
+     0.451582
+    ]
+   },
+   "output tokens per tool call": {
+    "repositories": 35,
+    "units": [
+     844,
+     4692
+    ],
+    "medians": [
+     284.874,
+     295.091
+    ],
+    "means": [
+     302.509,
+     306.451
+    ],
+    "ratio": 0.975541,
+    "ci": [
+     0.906998,
+     1.05607
+    ],
+    "p": 0.385466,
+    "repositories_higher_%": 37.1429,
+    "repositories_lower_%": 62.8571
+   }
+  },
+  "Infrastructure": {
+   "output tokens": {
+    "repositories": 48,
+    "units": [
+     881,
+     18517
+    ],
+    "medians": [
+     12357.5,
+     6691.5
+    ],
+    "means": [
+     14656.4,
+     6891.81
+    ],
+    "ratio": 1.88208,
+    "ci": [
+     1.5483,
+     2.32889
+    ],
+    "p": 5.86081e-08,
+    "repositories_higher_%": 81.25,
+    "repositories_lower_%": 18.75
+   },
+   "output tokens, Cliff's delta": {
+    "repositories": 48,
+    "mean": 0.33271,
+    "ci": [
+     0.247993,
+     0.412752
+    ]
+   },
+   "output tokens per tool call": {
+    "repositories": 48,
+    "units": [
+     881,
+     18319
+    ],
+    "medians": [
+     257.003,
+     288.732
+    ],
+    "means": [
+     279.48,
+     286.251
+    ],
+    "ratio": 0.953704,
+    "ci": [
+     0.891006,
+     1.02116
+    ],
+    "p": 0.142132,
+    "repositories_higher_%": 35.4167,
+    "repositories_lower_%": 64.5833
+   }
+  },
+  "Other": {
+   "output tokens": {
+    "repositories": 24,
+    "units": [
+     453,
+     10395
+    ],
+    "medians": [
+     10819.5,
+     7494.0
+    ],
+    "means": [
+     12108.9,
+     8241.54
+    ],
+    "ratio": 1.5272,
+    "ci": [
+     1.22447,
+     1.9614
+    ],
+    "p": 0.00350428,
+    "repositories_higher_%": 70.8333,
+    "repositories_lower_%": 29.1667
+   },
+   "output tokens, Cliff's delta": {
+    "repositories": 24,
+    "mean": 0.244406,
+    "ci": [
+     0.120419,
+     0.37952
+    ]
+   },
+   "output tokens per tool call": {
+    "repositories": 22,
+    "units": [
+     442,
+     10335
+    ],
+    "medians": [
+     281.025,
+     285.424
+    ],
+    "means": [
+     298.733,
+     286.267
+    ],
+    "ratio": 1.02652,
+    "ci": [
+     0.913071,
+     1.1542
+    ],
+    "p": 0.50284,
+    "repositories_higher_%": 63.6364,
+    "repositories_lower_%": 36.3636
+   }
+  }
+ },
+ "output tokens, against the other skill sessions of the same repositories": {
+  "Code Generation": {
+   "repositories": 28,
+   "units": [
+    558,
+    2029
+   ],
+   "medians": [
+    19142.5,
+    11312.2
+   ],
+   "means": [
+    23031.0,
+    14164.7
+   ],
+   "ratio": 1.64438,
+   "ci": [
+    1.34511,
+    2.01042
+   ],
+   "p": 8.2016e-05,
+   "repositories_higher_%": 82.1429,
+   "repositories_lower_%": 17.8571
+  },
+  "Debug & Analysis": {
+   "repositories": 19,
+   "units": [
+    1553,
+    885
+   ],
+   "medians": [
+    12763.0,
+    16521.0
+   ],
+   "means": [
+    13930.4,
+    14844.4
+   ],
+   "ratio": 0.911018,
+   "ci": [
+    0.690632,
+    1.23202
+   ],
+   "p": 0.515278,
+   "repositories_higher_%": 42.1053,
+   "repositories_lower_%": 57.8947
+  },
+  "Version Control": {
+   "repositories": 13,
+   "units": [
+    533,
+    510
+   ],
+   "medians": [
+    9802.0,
+    12438.0
+   ],
+   "means": [
+    11154.2,
+    13424.2
+   ],
+   "ratio": 0.821611,
+   "ci": [
+    0.660227,
+    1.0533
+   ],
+   "p": 0.146484,
+   "repositories_higher_%": 23.0769,
+   "repositories_lower_%": 76.9231
+  },
+  "Infrastructure": {
+   "repositories": 26,
+   "units": [
+    516,
+    2059
+   ],
+   "medians": [
+    12327.5,
+    17248.2
+   ],
+   "means": [
+    16914.2,
+    16976.7
+   ],
+   "ratio": 0.915881,
+   "ci": [
+    0.698393,
+    1.19948
+   ],
+   "p": 0.72654,
+   "repositories_higher_%": 46.1538,
+   "repositories_lower_%": 53.8462
+  },
+  "Other": {
+   "repositories": 15,
+   "units": [
+    342,
+    1081
+   ],
+   "medians": [
+    11100.0,
+    14373.5
+   ],
+   "means": [
+    12574.1,
+    16374.2
+   ],
+   "ratio": 0.856027,
+   "ci": [
+    0.658757,
+    1.1339
+   ],
+   "p": 0.25238,
+   "repositories_higher_%": 33.3333,
+   "repositories_lower_%": 66.6667
+  }
+ },
+ "sessions that use only this category, against non-skill sessions of the same repositories": {
+  "Code Generation": {
+   "tool calls": {
+    "repositories": 76,
+    "units": [
+     2423,
+     32561
+    ],
+    "medians": [
+     64.5,
+     25.25
+    ],
+    "means": [
+     63.8816,
+     26.5855
+    ],
+    "ratio": 2.39957,
+    "ci": [
+     2.15046,
+     2.72935
+    ],
+    "p": 8.55652e-14,
+    "repositories_higher_%": 96.0526,
+    "repositories_lower_%": 2.63158
+   },
+   "execution calls": {
+    "repositories": 76,
+    "units": [
+     2423,
+     32561
+    ],
+    "medians": [
+     20.75,
+     10.0
+    ],
+    "means": [
+     23.8553,
+     10.7171
+    ],
+    "ratio": 2.14132,
+    "ci": [
+     1.8751,
+     2.47876
+    ],
+    "p": 3.31389e-12,
+    "repositories_higher_%": 89.4737,
+    "repositories_lower_%": 10.5263
+   },
+   "writing calls": {
+    "repositories": 76,
+    "units": [
+     2423,
+     32561
+    ],
+    "medians": [
+     3.75,
+     1.25
+    ],
+    "means": [
+     4.59211,
+     1.66447
+    ],
+    "ratio": 1.84804,
+    "ci": [
+     1.62299,
+     2.11304
+    ],
+    "p": 1.69322e-10,
+    "repositories_higher_%": 72.3684,
+    "repositories_lower_%": 5.26316
+   },
+   "input tokens": {
+    "repositories": 47,
+    "units": [
+     608,
+     14975
+    ],
+    "medians": [
+     3015050.0,
+     1358130.0
+    ],
+    "means": [
+     3693320.0,
+     1596840.0
+    ],
+    "ratio": 2.45812,
+    "ci": [
+     2.11436,
+     2.89779
+    ],
+    "p": 3.55271e-13,
+    "repositories_higher_%": 97.8723,
+    "repositories_lower_%": 2.12766
+   },
+   "% Delegation asks": {
+    "repositories": 76,
+    "units": [
+     2423,
+     32561
+    ],
+    "medians": [
+     3.28815,
+     14.6923
+    ],
+    "means": [
+     10.7908,
+     15.9036
+    ],
+    "difference": -5.11282,
+    "ci": [
+     -9.04147,
+     -0.495043
+    ],
+    "p": 0.000129618,
+    "repositories_higher_%": 18.4211,
+    "repositories_lower_%": 76.3158
+   }
+  },
+  "Debug & Analysis": {
+   "tool calls": {
+    "repositories": 64,
+    "units": [
+     2663,
+     36341
+    ],
+    "medians": [
+     47.5,
+     25.0
+    ],
+    "means": [
+     60.1016,
+     30.6719
+    ],
+    "ratio": 1.8175,
+    "ci": [
+     1.53084,
+     2.1113
+    ],
+    "p": 8.65124e-10,
+    "repositories_higher_%": 95.3125,
+    "repositories_lower_%": 4.6875
+   },
+   "execution calls": {
+    "repositories": 64,
+    "units": [
+     2663,
+     36341
+    ],
+    "medians": [
+     16.0,
+     10.0
+    ],
+    "means": [
+     21.3516,
+     11.5938
+    ],
+    "ratio": 1.71557,
+    "ci": [
+     1.4184,
+     2.04467
+    ],
+    "p": 4.48758e-09,
+    "repositories_higher_%": 89.0625,
+    "repositories_lower_%": 10.9375
+   },
+   "writing calls": {
+    "repositories": 64,
+    "units": [
+     2663,
+     36341
+    ],
+    "medians": [
+     2.0,
+     1.25
+    ],
+    "means": [
+     2.80469,
+     1.75781
+    ],
+    "ratio": 1.27935,
+    "ci": [
+     1.09803,
+     1.50092
+    ],
+    "p": 0.00464223,
+    "repositories_higher_%": 53.125,
+    "repositories_lower_%": 26.5625
+   },
+   "input tokens": {
+    "repositories": 33,
+    "units": [
+     1506,
+     13662
+    ],
+    "medians": [
+     2465080.0,
+     1414910.0
+    ],
+    "means": [
+     3196810.0,
+     1782290.0
+    ],
+    "ratio": 1.82776,
+    "ci": [
+     1.51847,
+     2.19996
+    ],
+    "p": 3.45288e-07,
+    "repositories_higher_%": 87.8788,
+    "repositories_lower_%": 12.1212
+   },
+   "% Delegation asks": {
+    "repositories": 64,
+    "units": [
+     2663,
+     36341
+    ],
+    "medians": [
+     2.61905,
+     12.0536
+    ],
+    "means": [
+     8.85354,
+     13.0791
+    ],
+    "difference": -4.22556,
+    "ci": [
+     -6.9702,
+     -1.0226
+    ],
+    "p": 0.00137458,
+    "repositories_higher_%": 25.0,
+    "repositories_lower_%": 70.3125
+   }
+  },
+  "Version Control": {
+   "tool calls": {
+    "repositories": 64,
+    "units": [
+     4871,
+     35197
+    ],
+    "medians": [
+     46.25,
+     25.0
+    ],
+    "means": [
+     58.2031,
+     26.8516
+    ],
+    "ratio": 1.89747,
+    "ci": [
+     1.54767,
+     2.33587
+    ],
+    "p": 9.46906e-08,
+    "repositories_higher_%": 81.25,
+    "repositories_lower_%": 18.75
+   },
+   "execution calls": {
+    "repositories": 64,
+    "units": [
+     4871,
+     35197
+    ],
+    "medians": [
+     19.0,
+     9.0
+    ],
+    "means": [
+     25.0859,
+     10.7344
+    ],
+    "ratio": 1.86024,
+    "ci": [
+     1.488,
+     2.32416
+    ],
+    "p": 1.31262e-06,
+    "repositories_higher_%": 79.6875,
+    "repositories_lower_%": 17.1875
+   },
+   "writing calls": {
+    "repositories": 64,
+    "units": [
+     4871,
+     35197
+    ],
+    "medians": [
+     2.0,
+     2.0
+    ],
+    "means": [
+     3.53906,
+     1.84375
+    ],
+    "ratio": 1.34454,
+    "ci": [
+     1.09109,
+     1.66838
+    ],
+    "p": 0.015654,
+    "repositories_higher_%": 50.0,
+    "repositories_lower_%": 20.3125
+   },
+   "input tokens": {
+    "repositories": 34,
+    "units": [
+     625,
+     4738
+    ],
+    "medians": [
+     1905790.0,
+     1249610.0
+    ],
+    "means": [
+     2911680.0,
+     1514980.0
+    ],
+    "ratio": 1.71091,
+    "ci": [
+     1.30466,
+     2.32104
+    ],
+    "p": 0.0014678,
+    "repositories_higher_%": 70.5882,
+    "repositories_lower_%": 29.4118
+   },
+   "% Delegation asks": {
+    "repositories": 64,
+    "units": [
+     4871,
+     35197
+    ],
+    "medians": [
+     15.4762,
+     12.9733
+    ],
+    "means": [
+     24.9138,
+     17.2541
+    ],
+    "difference": 7.6597,
+    "ci": [
+     1.6453,
+     14.0688
+    ],
+    "p": 0.189066,
+    "repositories_higher_%": 45.3125,
+    "repositories_lower_%": 46.875
+   }
+  },
+  "Infrastructure": {
+   "tool calls": {
+    "repositories": 73,
+    "units": [
+     4608,
+     41224
+    ],
+    "medians": [
+     43.0,
+     26.5
+    ],
+    "means": [
+     47.9041,
+     26.3014
+    ],
+    "ratio": 1.7846,
+    "ci": [
+     1.62324,
+     1.96651
+    ],
+    "p": 1.2968e-12,
+    "repositories_higher_%": 91.7808,
+    "repositories_lower_%": 8.21918
+   },
+   "execution calls": {
+    "repositories": 73,
+    "units": [
+     4608,
+     41224
+    ],
+    "medians": [
+     16.0,
+     10.0
+    ],
+    "means": [
+     18.637,
+     10.5548
+    ],
+    "ratio": 1.63284,
+    "ci": [
+     1.42869,
+     1.87444
+    ],
+    "p": 1.34134e-09,
+    "repositories_higher_%": 82.1918,
+    "repositories_lower_%": 15.0685
+   },
+   "writing calls": {
+    "repositories": 73,
+    "units": [
+     4608,
+     41224
+    ],
+    "medians": [
+     1.0,
+     1.0
+    ],
+    "means": [
+     2.53425,
+     1.58219
+    ],
+    "ratio": 1.21854,
+    "ci": [
+     1.05448,
+     1.4234
+    ],
+    "p": 0.0258533,
+    "repositories_higher_%": 39.726,
+    "repositories_lower_%": 27.3973
+   },
+   "input tokens": {
+    "repositories": 44,
+    "units": [
+     741,
+     18163
+    ],
+    "medians": [
+     2356780.0,
+     1234190.0
+    ],
+    "means": [
+     2739000.0,
+     1279380.0
+    ],
+    "ratio": 1.93062,
+    "ci": [
+     1.57305,
+     2.41762
+    ],
+    "p": 4.22033e-07,
+    "repositories_higher_%": 77.2727,
+    "repositories_lower_%": 22.7273
+   },
+   "% Delegation asks": {
+    "repositories": 73,
+    "units": [
+     4608,
+     41224
+    ],
+    "medians": [
+     8.33333,
+     16.8605
+    ],
+    "means": [
+     12.5584,
+     19.8835
+    ],
+    "difference": -7.32508,
+    "ci": [
+     -11.4225,
+     -3.4458
+    ],
+    "p": 7.33817e-05,
+    "repositories_higher_%": 24.6575,
+    "repositories_lower_%": 72.6027
+   }
+  },
+  "Other": {
+   "tool calls": {
+    "repositories": 30,
+    "units": [
+     610,
+     21201
+    ],
+    "medians": [
+     35.25,
+     24.5
+    ],
+    "means": [
+     44.5833,
+     28.1667
+    ],
+    "ratio": 1.54982,
+    "ci": [
+     1.15818,
+     2.05505
+    ],
+    "p": 0.00510702,
+    "repositories_higher_%": 73.3333,
+    "repositories_lower_%": 23.3333
+   },
+   "execution calls": {
+    "repositories": 30,
+    "units": [
+     610,
+     21201
+    ],
+    "medians": [
+     11.5,
+     9.0
+    ],
+    "means": [
+     13.5,
+     10.6667
+    ],
+    "ratio": 1.05081,
+    "ci": [
+     0.67683,
+     1.54788
+    ],
+    "p": 0.338855,
+    "repositories_higher_%": 56.6667,
+    "repositories_lower_%": 36.6667
+   },
+   "writing calls": {
+    "repositories": 30,
+    "units": [
+     610,
+     21201
+    ],
+    "medians": [
+     2.25,
+     2.0
+    ],
+    "means": [
+     3.21667,
+     1.88333
+    ],
+    "ratio": 1.24292,
+    "ci": [
+     0.965961,
+     1.59224
+    ],
+    "p": 0.0819587,
+    "repositories_higher_%": 56.6667,
+    "repositories_lower_%": 23.3333
+   },
+   "input tokens": {
+    "repositories": 21,
+    "units": [
+     360,
+     10158
+    ],
+    "medians": [
+     1753350.0,
+     1365340.0
+    ],
+    "means": [
+     1878780.0,
+     1869380.0
+    ],
+    "ratio": 1.08907,
+    "ci": [
+     0.811596,
+     1.4983
+    ],
+    "p": 1.0,
+    "repositories_higher_%": 38.0952,
+    "repositories_lower_%": 61.9048
+   },
+   "% Delegation asks": {
+    "repositories": 30,
+    "units": [
+     610,
+     21201
+    ],
+    "medians": [
+     21.1111,
+     17.9024
+    ],
+    "means": [
+     33.3642,
+     17.8333
+    ],
+    "difference": 15.5309,
+    "ci": [
+     4.9095,
+     26.2958
+    ],
+    "p": 0.025221,
+    "repositories_higher_%": 60.0,
+    "repositories_lower_%": 36.6667
+   }
+  }
+ }
+}

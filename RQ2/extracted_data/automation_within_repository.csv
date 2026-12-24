@@ -1,0 +1,17 @@
+repository,human_sessions,human_distinct_skills,human_Code Generation,human_Debug & Analysis,human_Version Control,human_Infrastructure,human_Other,automated_sessions,automated_distinct_skills,automated_Code Generation,automated_Debug & Analysis,automated_Version Control,automated_Infrastructure,automated_Other
+azure/azure-sdk-for-js,141,3.28,5.59441,6.29371,0,88.1119,0,5,2,0,0,0,100,0
+copilot-community-sdk/copilot-sdk-java,7,2,28.5714,0,71.4286,0,0,13,1,0,0,100,0,0
+dotnet/android,51,4.66,16.4179,14.9254,0,68.6567,0,10,2,0,0,0,100,0
+dotnet/macios,6,4,0,16.6667,0,83.3333,0,6,2,0,0,0,100,0
+dotnet/runtime,1316,3.615,6.07595,73.0127,0.556962,20.3544,0,10,4,0,55.5556,0,44.4444,0
+dotnet/sdk,70,8.775,74.2268,22.6804,0,3.09278,0,15,4,83.871,16.129,0,0,0
+elastic/terraform-provider-elasticstack,5,4,0,0,0,50,50,17,1.71,0,100,0,0,0
+github/copilot-sdk-java,9,3,0,0,100,0,0,23,2.165,0,0,100,0,0
+github/gh-aw,4001,66,24.4444,10.3955,31.3183,28.6252,5.21657,4180,31.725,10.3705,4.55084,69.7006,14.1939,1.18423
+github/gh-aw-firewall,206,9.25,0,39.6907,10.3093,50,0,133,6,0,27.381,0,72.619,0
+github/gh-aw-mcpg,16,2,0,0,0,100,0,18,1,0,0,0,100,0
+githubnext/gh-aw-workshop,245,3,0,0,1.8797,98.1203,0,336,1,0,0,0,100,0
+githubnext/rig,45,1,0,0,0,100,0,22,1,0,0,0,100,0
+microsoft/testfx,22,6,17.3913,60.8696,0,21.7391,0,38,8.91,30.1205,69.8795,0,0,0
+microsoft/typespec,151,3.58,46.7742,48.9247,4.30108,0,0,8,4,37.5,62.5,0,0,0
+mitchdenny/hex1b,16,2.29,36.8421,5.26316,0,0,57.8947,5,1,0,100,0,0,0

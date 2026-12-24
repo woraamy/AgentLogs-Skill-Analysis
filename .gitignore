@@ -1,0 +1,12 @@
+# large inputs and intermediate tables, rebuilt by the scripts in data/scripts
+data/raw/
+data/interim/
+
+# local environment, secrets and caches
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/

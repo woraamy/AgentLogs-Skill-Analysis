@@ -1,0 +1,233 @@
+{
+ "repositories with a skill count": {
+  "repositories": 403,
+  "of": 528,
+  "median skills": 5.0
+ },
+ "repository skills that agents called": {
+  "skills called": 1448,
+  "% in the snapshot": 64.5718
+ },
+ "% of sessions that call a repository skill, by number of skills, same activity mix": {
+  "1": 21.3893,
+  "2-3": 17.1323,
+  "4-9": 19.1129,
+  "10-24": 20.1422,
+  "25+": 19.4214
+ },
+ "Spearman's rho, number of skills and % of sessions": 0.0153623,
+ "% of sessions that call a skill, by activity band": {
+  "10-20": {
+   "repositories": 255,
+   "median": 16.6667,
+   "median_ci": [
+    13.3333,
+    20.0
+   ],
+   "q1": 9.09091,
+   "q3": 30.7692,
+   "mean": 23.1226,
+   "mean_ci": [
+    20.9529,
+    25.4754
+   ]
+  },
+  "21-100": {
+   "repositories": 319,
+   "median": 10.1266,
+   "median_ci": [
+    8.75,
+    11.4754
+   ],
+   "q1": 4.1886,
+   "q3": 23.9737,
+   "mean": 17.6615,
+   "mean_ci": [
+    15.5391,
+    19.703
+   ]
+  },
+  "101+": {
+   "repositories": 168,
+   "median": 8.16011,
+   "median_ci": [
+    5.55556,
+    10.4496
+   ],
+   "q1": 2.53519,
+   "q3": 18.1838,
+   "mean": 13.3101,
+   "mean_ci": [
+    11.3139,
+    15.5369
+   ]
+  }
+ },
+ "% of sessions that call a skill, by size quartile, same activity mix": {
+  "1": 20.1094,
+  "2": 16.3801,
+  "3": 18.0751,
+  "4": 20.4932
+ },
+ "% of sessions that call a skill, by size quartile": {
+  "1": {
+   "repositories": 186,
+   "median": 10.5263,
+   "median_ci": [
+    9.30233,
+    14.2857
+   ],
+   "q1": 5.88235,
+   "q3": 30.7692,
+   "mean": 20.9675,
+   "mean_ci": [
+    18.0305,
+    24.1418
+   ]
+  },
+  "2": {
+   "repositories": 185,
+   "median": 10.0,
+   "median_ci": [
+    8.75,
+    13.7255
+   ],
+   "q1": 5.0,
+   "q3": 24.4444,
+   "mean": 16.8782,
+   "mean_ci": [
+    14.4661,
+    19.4296
+   ]
+  },
+  "3": {
+   "repositories": 185,
+   "median": 10.6667,
+   "median_ci": [
+    9.09091,
+    12.2807
+   ],
+   "q1": 5.43478,
+   "q3": 24.1546,
+   "mean": 17.6863,
+   "mean_ci": [
+    15.1941,
+    20.6606
+   ]
+  },
+  "4": {
+   "repositories": 185,
+   "median": 13.4615,
+   "median_ci": [
+    11.1111,
+    16.1111
+   ],
+   "q1": 7.14286,
+   "q3": 25.0,
+   "mean": 18.7297,
+   "mean_ci": [
+    16.3762,
+    21.1045
+   ]
+  }
+ },
+ "different skills called, median by number of skills": {
+  "1": 1.0,
+  "2-3": 2.0,
+  "4-9": 3.0,
+  "10-24": 4.0,
+  "25+": 3.0
+ },
+ "Figure 2: % of a repository's skills ever called, by number of skills": {
+  "1": {
+   "repositories": 71,
+   "median": 100.0,
+   "median_ci": [
+    100.0,
+    100.0
+   ],
+   "q1": 100.0,
+   "q3": 100.0,
+   "mean": 100.0,
+   "mean_ci": [
+    100.0,
+    100.0
+   ]
+  },
+  "2-3": {
+   "repositories": 88,
+   "median": 66.6667,
+   "median_ci": [
+    50.0,
+    66.6667
+   ],
+   "q1": 50.0,
+   "q3": 100.0,
+   "mean": 69.1288,
+   "mean_ci": [
+    63.8258,
+    74.4366
+   ]
+  },
+  "4-9": {
+   "repositories": 123,
+   "median": 50.0,
+   "median_ci": [
+    40.0,
+    60.0
+   ],
+   "q1": 25.0,
+   "q3": 83.3333,
+   "mean": 56.6092,
+   "mean_ci": [
+    51.4682,
+    62.1862
+   ]
+  },
+  "10-24": {
+   "repositories": 100,
+   "median": 24.2647,
+   "median_ci": [
+    19.375,
+    29.2857
+   ],
+   "q1": 12.5,
+   "q3": 38.5684,
+   "mean": 29.5834,
+   "mean_ci": [
+    25.289,
+    34.3688
+   ]
+  },
+  "25+": {
+   "repositories": 21,
+   "median": 8.0,
+   "median_ci": [
+    4.0,
+    13.4615
+   ],
+   "q1": 4.0,
+   "q3": 15.3846,
+   "mean": 18.2568,
+   "mean_ci": [
+    7.89856,
+    31.5006
+   ]
+  }
+ },
+ "% of a repository's skills ever called": {
+  "repositories": 403,
+  "median": 50.0,
+  "median_ci": [
+   50.0,
+   60.0
+  ],
+  "q1": 25.0,
+  "q3": 100.0,
+  "mean": 58.2829,
+  "mean_ci": [
+   54.9415,
+   61.7245
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "AgentLogs": {
+  "observable sessions": 624668,
+  "repositories": 39599,
+  "sessions with an empty log": 11217
+ },
+ "skill use": {
+  "log records of skill calls": 65619,
+  "skill calls": 32808,
+  "skill sessions": 22400,
+  "repositories": 1862,
+  "log entries of these sessions": 4630258
+ },
+ "corpora": {
+  "repository": {
+   "repositories": 914,
+   "skill sessions": 20755,
+   "% of skill calls to built-in or plugin skills": 3.81586
+  },
+  "platform": {
+   "repositories": 889,
+   "skill sessions": 1554,
+   "% of skill calls to built-in or plugin skills": 97.867,
+   "repositories that called only built-in skills": 882
+  }
+ },
+ "calls without a known source": {
+  "calls": 107,
+  "sessions": 91,
+  "repositories": 59
+ },
+ "calls with a known source": {
+  "calls": 32701,
+  "skill sessions": 22309,
+  "repositories": 1803
+ },
+ "availability of repository-stored skills": {
+  "repository-folder pairs searched": 3682,
+  "first folder support": "2025-12-19",
+  "last folder support": "2026-02-07",
+  "repositories dated by introduction commit": 852,
+  "repositories dated by first load, before the commit": 37,
+  "repositories dated by first load, no commit found": 25
+ },
+ "Table 1": {
+  "Before filtering": {
+   "repositories": 1803,
+   "sessions": 210504,
+   "skill sessions": 22309,
+   "non-skill sessions": 188195
+  },
+  "Filter 1: skills were available": {
+   "repositories": 1803,
+   "sessions": 107649,
+   "skill sessions": 22265,
+   "non-skill sessions": 85384
+  },
+  "Filter 2: at least ten sessions left (study dataset)": {
+   "repositories": 742,
+   "sessions": 104239,
+   "skill sessions": 20710,
+   "non-skill sessions": 83529
+  },
+  "Repository-stored": {
+   "repositories": 528,
+   "sessions": 93313,
+   "skill sessions": 20070,
+   "non-skill sessions": 73243
+  },
+  "Plugin/built-in": {
+   "repositories": 214,
+   "sessions": 10926,
+   "skill sessions": 640,
+   "non-skill sessions": 10286
+  }
+ },
+ "filters": {
+  "sessions before availability": 102755,
+  "sessions after removal": 100,
+  "skill sessions dropped by filter 1": 44,
+  "repositories dropped by filter 2": 1061,
+  "% of sessions dropped by filter 2": 3.1677
+ },
+ "study dataset": {
+  "tasks (whose first session is in the study dataset)": 59519,
+  "skill calls": 30944,
+  "% skill sessions": 19.8678,
+  "% of skill calls in github/gh-aw": 38.3273,
+  "first session": "2025-12-19",
+  "last session": "2026-09-29",
+  "repositories with 5+ skill sessions": 335,
+  "repositories with 50+ sessions": 279
+ }
+}

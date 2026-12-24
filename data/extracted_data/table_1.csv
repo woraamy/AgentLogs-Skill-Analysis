@@ -1,0 +1,6 @@
+,repositories,sessions,skill sessions,non-skill sessions
+Before filtering,1803,210504,22309,188195
+Filter 1: skills were available,1803,107649,22265,85384
+Filter 2: at least ten sessions left (study dataset),742,104239,20710,83529
+Repository-stored,528,93313,20070,73243
+Plugin/built-in,214,10926,640,10286

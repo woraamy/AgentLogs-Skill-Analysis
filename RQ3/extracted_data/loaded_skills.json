@@ -1,0 +1,447 @@
+{
+ "tasks that loaded one skill": {
+  "tasks": 10549,
+  "repositories": 669
+ },
+ "merge rate per doubling of the file length": {
+  "all": {
+   "tasks": 9147,
+   "repositories": 199,
+   "change": 0.0254309,
+   "ci": [
+    -2.26552,
+    2.31638
+   ],
+   "p": 0.982642
+  },
+  "without built-in skills": {
+   "tasks": 8765,
+   "repositories": 180,
+   "change": -0.441162,
+   "ci": [
+    -2.86682,
+    1.9845
+   ],
+   "p": 0.721487
+  },
+  "without github/gh-aw": {
+   "tasks": 5280,
+   "repositories": 198,
+   "change": 0.010461,
+   "ci": [
+    -2.33587,
+    2.35679
+   ],
+   "p": 0.993028
+  }
+ },
+ "merge rate by file length, against the non-skill tasks of the same repositories": {
+  "<500": {
+   "repositories": 42,
+   "units": [
+    913,
+    13348
+   ],
+   "medians": [
+    83.5034,
+    80.1316
+   ],
+   "means": [
+    81.0261,
+    79.7475
+   ],
+   "difference": 1.27862,
+   "ci": [
+    -3.47769,
+    6.05978
+   ],
+   "p": 0.605621,
+   "repositories_higher_%": 52.381,
+   "repositories_lower_%": 40.4762
+  },
+  "500-1k": {
+   "repositories": 47,
+   "units": [
+    1450,
+    16740
+   ],
+   "medians": [
+    84.6154,
+    84.2105
+   ],
+   "means": [
+    81.3339,
+    82.0492
+   ],
+   "difference": -0.715233,
+   "ci": [
+    -4.33254,
+    2.74729
+   ],
+   "p": 0.914604,
+   "repositories_higher_%": 48.9362,
+   "repositories_lower_%": 46.8085
+  },
+  "1k-2k": {
+   "repositories": 63,
+   "units": [
+    2611,
+    19033
+   ],
+   "medians": [
+    82.6087,
+    83.7838
+   ],
+   "means": [
+    75.5703,
+    79.7544
+   ],
+   "difference": -4.18401,
+   "ci": [
+    -8.14994,
+    -0.0635323
+   ],
+   "p": 0.062441,
+   "repositories_higher_%": 36.5079,
+   "repositories_lower_%": 53.9683
+  },
+  "2k-4k": {
+   "repositories": 74,
+   "units": [
+    2474,
+    18901
+   ],
+   "medians": [
+    87.5,
+    82.1251
+   ],
+   "means": [
+    80.1902,
+    80.6036
+   ],
+   "difference": -0.413369,
+   "ci": [
+    -5.2615,
+    4.51017
+   ],
+   "p": 0.778646,
+   "repositories_higher_%": 52.7027,
+   "repositories_lower_%": 36.4865
+  },
+  "4k-8k": {
+   "repositories": 25,
+   "units": [
+    362,
+    11477
+   ],
+   "medians": [
+    83.3333,
+    82.2126
+   ],
+   "means": [
+    80.4829,
+    79.5806
+   ],
+   "difference": 0.902279,
+   "ci": [
+    -5.23481,
+    6.2462
+   ],
+   "p": 0.647568,
+   "repositories_higher_%": 48.0,
+   "repositories_lower_%": 48.0
+  },
+  "8k+": {
+   "repositories": 7,
+   "units": [
+    1064,
+    9099
+   ],
+   "medians": [
+    83.2215,
+    82.2126
+   ],
+   "means": [
+    80.6381,
+    85.3021
+   ],
+   "difference": -4.66398,
+   "ci": [
+    -15.5349,
+    3.84656
+   ],
+   "p": 0.6875,
+   "repositories_higher_%": 42.8571,
+   "repositories_lower_%": 42.8571
+  }
+ },
+ "merge rate by number of skills": {
+  "none (compared with skill-using tasks)": 81.2284,
+  "1": {
+   "repositories": 246,
+   "units": 9776,
+   "mean": 80.9337,
+   "ci": [
+    78.3648,
+    83.4715
+   ],
+   "median": 86.6667
+  },
+  "2": {
+   "repositories": 46,
+   "units": 2028,
+   "mean": 80.9969,
+   "ci": [
+    74.0764,
+    87.0718
+   ],
+   "median": 85.3571
+  },
+  "3": {
+   "repositories": 19,
+   "units": 576,
+   "mean": 79.6893,
+   "ci": [
+    71.8086,
+    86.9827
+   ],
+   "median": 83.3333
+  },
+  "4+": {
+   "repositories": 16,
+   "units": 470,
+   "mean": 88.1203,
+   "ci": [
+    83.5247,
+    92.503
+   ],
+   "median": 86.1782
+  }
+ },
+ "four or more skills against one": {
+  "after controls": {
+   "repositories": 14,
+   "units": 5382,
+   "difference": 8.68847,
+   "ci": [
+    2.74697,
+    14.63
+   ],
+   "p": 0.0041546
+  },
+  "after controls, number of sessions fixed": {
+   "repositories": 14,
+   "units": 5382,
+   "difference": 6.66065,
+   "ci": [
+    -0.0801424,
+    13.4014
+   ],
+   "p": 0.0527824
+  }
+ },
+ "per additional skill, number of sessions fixed": {
+  "tasks": 11609,
+  "repositories": 151,
+  "change": 0.229177,
+  "ci": [
+   -1.11615,
+   1.5745
+  ],
+  "p": 0.738465
+ },
+ "merged against rejected PRs": {
+  "% from tasks that used a skill": {
+   "repositories": 252,
+   "units": [
+    35544,
+    8959
+   ],
+   "medians": [
+    13.1183,
+    14.9405
+   ],
+   "means": [
+    20.2296,
+    20.8437
+   ],
+   "difference": -0.61414,
+   "ci": [
+    -2.34849,
+    1.17948
+   ],
+   "p": 0.771306,
+   "repositories_higher_%": 52.7778,
+   "repositories_lower_%": 42.0635
+  },
+  "mean number of skills": {
+   "repositories": 68,
+   "units": [
+    8488,
+    2105
+   ],
+   "medians": [
+    1.12312,
+    1.10556
+   ],
+   "means": [
+    1.40228,
+    1.3459
+   ],
+   "difference": 0.0563813,
+   "ci": [
+    -0.0630295,
+    0.193448
+   ],
+   "p": 0.0636443,
+   "repositories_higher_%": 54.4118,
+   "repositories_lower_%": 23.5294
+  },
+  "number of skills, Cliff's delta": {
+   "repositories": 68,
+   "mean": -0.0107062,
+   "ci": [
+    -0.0648893,
+    0.0345769
+   ]
+  },
+  "% with a single skill": {
+   "repositories": 68,
+   "units": [
+    8488,
+    2105
+   ],
+   "medians": [
+    89.4444,
+    90.0
+   ],
+   "means": [
+    81.745,
+    79.7411
+   ],
+   "difference": 2.00396,
+   "ci": [
+    -2.42766,
+    7.28868
+   ],
+   "p": 0.332357,
+   "repositories_higher_%": 30.8824,
+   "repositories_lower_%": 47.0588
+  },
+  "% that used Code Generation": {
+   "repositories": 62,
+   "units": [
+    8309,
+    2031
+   ],
+   "medians": [
+    14.5105,
+    16.6667
+   ],
+   "means": [
+    30.739,
+    30.623
+   ],
+   "difference": 0.116051,
+   "ci": [
+    -4.06392,
+    4.18683
+   ],
+   "p": 0.963825,
+   "repositories_higher_%": 33.871,
+   "repositories_lower_%": 32.2581
+  },
+  "% that used Debug & Analysis": {
+   "repositories": 62,
+   "units": [
+    8309,
+    2031
+   ],
+   "medians": [
+    7.68779,
+    5.16582
+   ],
+   "means": [
+    25.4468,
+    23.0345
+   ],
+   "difference": 2.41232,
+   "ci": [
+    -1.03631,
+    6.11509
+   ],
+   "p": 0.204297,
+   "repositories_higher_%": 33.871,
+   "repositories_lower_%": 22.5806
+  },
+  "% that used Version Control": {
+   "repositories": 62,
+   "units": [
+    8309,
+    2031
+   ],
+   "medians": [
+    0.277688,
+    0.0
+   ],
+   "means": [
+    22.7036,
+    21.6084
+   ],
+   "difference": 1.09512,
+   "ci": [
+    -1.3772,
+    3.33685
+   ],
+   "p": 0.253644,
+   "repositories_higher_%": 32.2581,
+   "repositories_lower_%": 16.129
+  },
+  "% that used Infrastructure": {
+   "repositories": 62,
+   "units": [
+    8309,
+    2031
+   ],
+   "medians": [
+    21.1111,
+    20.7143
+   ],
+   "means": [
+    34.0817,
+    35.2144
+   ],
+   "difference": -1.1327,
+   "ci": [
+    -4.42476,
+    2.06116
+   ],
+   "p": 0.63479,
+   "repositories_higher_%": 24.1935,
+   "repositories_lower_%": 32.2581
+  },
+  "% that used Other": {
+   "repositories": 62,
+   "units": [
+    8309,
+    2031
+   ],
+   "medians": [
+    0.0,
+    0.0
+   ],
+   "means": [
+    7.78246,
+    8.75615
+   ],
+   "difference": -0.973692,
+   "ci": [
+    -4.30365,
+    1.5123
+   ],
+   "p": 0.609235,
+   "repositories_higher_%": 14.5161,
+   "repositories_lower_%": 9.67742
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "main (90-day windows)": {
+  "log_tokens, all tasks": {
+   "repositories": 205,
+   "estimate": 1.08153,
+   "ci": [
+    1.00331,
+    1.17031
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 179,
+   "estimate": 0.938113,
+   "ci": [
+    0.867984,
+    1.01673
+   ]
+  }
+ },
+ "placebo date 90 days earlier": {
+  "log_tokens, all tasks": {
+   "repositories": 132,
+   "estimate": 0.973688,
+   "ci": [
+    0.897802,
+    1.06343
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 131,
+   "estimate": 0.974359,
+   "ci": [
+    0.8948,
+    1.06406
+   ]
+  }
+ },
+ "developer-directed tasks": {
+  "log_tokens, all tasks": {
+   "repositories": 204,
+   "estimate": 1.07736,
+   "ci": [
+    0.997897,
+    1.16449
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 177,
+   "estimate": 0.933683,
+   "ci": [
+    0.860653,
+    1.00773
+   ]
+  }
+ },
+ "60-day windows": {
+  "log_tokens, all tasks": {
+   "repositories": 184,
+   "estimate": 1.038,
+   "ci": [
+    0.954629,
+    1.1229
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 161,
+   "estimate": 0.903727,
+   "ci": [
+    0.826095,
+    0.985789
+   ]
+  }
+ },
+ "120-day windows": {
+  "log_tokens, all tasks": {
+   "repositories": 216,
+   "estimate": 1.05693,
+   "ci": [
+    0.983415,
+    1.13424
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 189,
+   "estimate": 0.921188,
+   "ci": [
+    0.857337,
+    0.991848
+   ]
+  }
+ },
+ "control: never and not yet adopted": {
+  "log_tokens, all tasks": {
+   "repositories": 205,
+   "estimate": 1.08355,
+   "ci": [
+    1.00506,
+    1.17216
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 179,
+   "estimate": 0.940094,
+   "ci": [
+    0.869603,
+    1.01884
+   ]
+  }
+ },
+ "control: later adopters only": {
+  "log_tokens, all tasks": {
+   "repositories": 129,
+   "estimate": 1.16869,
+   "ci": [
+    1.06051,
+    1.28988
+   ]
+  },
+  "log_tokens, non-skill tasks": {
+   "repositories": 116,
+   "estimate": 1.05411,
+   "ci": [
+    0.954128,
+    1.16806
+   ]
+  }
+ }
+}

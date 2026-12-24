@@ -1,0 +1,825 @@
+{
+ "sample, skill-using and non-skill": {
+  "sessions": [
+   20707,
+   82662
+  ],
+  "tasks": [
+   15741,
+   43132
+  ],
+  "tasks with a merged or closed PR": [
+   14242,
+   38117
+  ],
+  "tasks with a PR": [
+   15032,
+   39773
+  ]
+ },
+ "any session": {
+  "merged": {
+   "repositories": 237,
+   "units": [
+    12940,
+    30363
+   ],
+   "medians": [
+    83.3333,
+    83.3333
+   ],
+   "means": [
+    79.6805,
+    81.2284
+   ],
+   "difference": -1.54795,
+   "ci": [
+    -3.62752,
+    0.459757
+   ],
+   "p": 0.274884,
+   "repositories_higher_%": 44.7257,
+   "repositories_lower_%": 44.3038
+  },
+  "lines": {
+   "repositories": 254,
+   "units": [
+    13707,
+    31639
+   ],
+   "medians": [
+    213.0,
+    142.5
+   ],
+   "means": [
+    1033.96,
+    853.0
+   ],
+   "ratio": 1.58672,
+   "ci": [
+    1.36668,
+    1.83206
+   ],
+   "p": 1.77702e-09,
+   "repositories_higher_%": 64.1732,
+   "repositories_lower_%": 34.252
+  },
+  "files": {
+   "repositories": 254,
+   "units": [
+    13707,
+    31639
+   ],
+   "medians": [
+    5.0,
+    4.0
+   ],
+   "means": [
+    9.00197,
+    6.4685
+   ],
+   "ratio": 1.24495,
+   "ci": [
+    1.14962,
+    1.34902
+   ],
+   "p": 3.52203e-08,
+   "repositories_higher_%": 59.8425,
+   "repositories_lower_%": 27.5591
+  },
+  "follow_up": {
+   "repositories": 266,
+   "units": [
+    14395,
+    34466
+   ],
+   "medians": [
+    34.7382,
+    25.0
+   ],
+   "means": [
+    34.7393,
+    26.1379
+   ],
+   "difference": 8.60148,
+   "ci": [
+    6.28917,
+    10.9348
+   ],
+   "p": 3.50006e-11,
+   "repositories_higher_%": 65.4135,
+   "repositories_lower_%": 29.3233
+  },
+  "merged, after controls": {
+   "repositories": 237,
+   "units": 43303,
+   "difference": -2.3404,
+   "ci": [
+    -4.47679,
+    -0.204014
+   ],
+   "p": 0.0317798
+  },
+  "follow_up, after controls": {
+   "repositories": 266,
+   "units": 48861,
+   "difference": 10.7105,
+   "ci": [
+    8.24451,
+    13.1765
+   ],
+   "p": 1.69672e-17
+  },
+  "lines, after controls": {
+   "repositories": 254,
+   "units": 45346,
+   "ratio": 1.43623,
+   "ci": [
+    1.25663,
+    1.6415
+   ],
+   "p": 1.08678e-07,
+   "log_ratio": 0.362022
+  }
+ },
+ "effect sizes": {
+  "merged": {
+   "repositories": 237,
+   "odds_ratio": 0.893357,
+   "ci": [
+    0.77021,
+    1.03664
+   ]
+  },
+  "lines, Cliff's delta": {
+   "repositories": 254,
+   "mean": 0.118185,
+   "ci": [
+    0.0830461,
+    0.155324
+   ]
+  }
+ },
+ "without github/gh-aw": {
+  "merged": {
+   "repositories": 236,
+   "units": [
+    7196,
+    22273
+   ],
+   "medians": [
+    83.3333,
+    83.5586
+   ],
+   "means": [
+    79.6581,
+    81.2242
+   ],
+   "difference": -1.56614,
+   "ci": [
+    -3.70764,
+    0.487031
+   ],
+   "p": 0.263886,
+   "repositories_higher_%": 44.4915,
+   "repositories_lower_%": 44.4915
+  },
+  "merged, after controls": {
+   "repositories": 236,
+   "units": 29469,
+   "difference": -2.34422,
+   "ci": [
+    -4.49025,
+    -0.198186
+   ],
+   "p": 0.0322735
+  }
+ },
+ "single-session tasks": {
+  "merged": {
+   "repositories": 166,
+   "units": [
+    8042,
+    19852
+   ],
+   "medians": [
+    80.0,
+    83.3333
+   ],
+   "means": [
+    76.4739,
+    79.0339
+   ],
+   "difference": -2.56006,
+   "ci": [
+    -5.19537,
+    0.0909731
+   ],
+   "p": 0.0661706,
+   "repositories_higher_%": 40.9639,
+   "repositories_lower_%": 50.0
+  },
+  "merged, after controls": {
+   "repositories": 166,
+   "units": 27894,
+   "difference": -2.74043,
+   "ci": [
+    -5.58948,
+    0.108631
+   ],
+   "p": 0.0593937
+  }
+ },
+ "first session": {
+  "merged": {
+   "repositories": 219,
+   "units": [
+    11988,
+    29966
+   ],
+   "medians": [
+    83.3333,
+    84.6154
+   ],
+   "means": [
+    79.2019,
+    81.6605
+   ],
+   "difference": -2.4586,
+   "ci": [
+    -4.58089,
+    -0.407933
+   ],
+   "p": 0.0531252,
+   "repositories_higher_%": 41.0959,
+   "repositories_lower_%": 48.8584
+  },
+  "lines": {
+   "repositories": 235,
+   "units": [
+    12678,
+    31267
+   ],
+   "medians": [
+    206.0,
+    146.0
+   ],
+   "means": [
+    1058.83,
+    900.57
+   ],
+   "ratio": 1.45513,
+   "ci": [
+    1.26769,
+    1.6919
+   ],
+   "p": 9.19848e-07,
+   "repositories_higher_%": 64.2553,
+   "repositories_lower_%": 34.0426
+  },
+  "files": {
+   "repositories": 235,
+   "units": [
+    12678,
+    31267
+   ],
+   "medians": [
+    5.0,
+    4.0
+   ],
+   "means": [
+    8.54255,
+    6.62766
+   ],
+   "ratio": 1.17081,
+   "ci": [
+    1.08769,
+    1.26646
+   ],
+   "p": 0.000133113,
+   "repositories_higher_%": 54.4681,
+   "repositories_lower_%": 29.7872
+  },
+  "follow_up": {
+   "repositories": 248,
+   "units": [
+    13319,
+    34540
+   ],
+   "medians": [
+    27.2727,
+    28.5714
+   ],
+   "means": [
+    28.6239,
+    28.8723
+   ],
+   "difference": -0.248375,
+   "ci": [
+    -2.55053,
+    2.01111
+   ],
+   "p": 0.592455,
+   "repositories_higher_%": 45.1613,
+   "repositories_lower_%": 50.0
+  },
+  "merged, after controls": {
+   "repositories": 219,
+   "units": 41954,
+   "difference": -2.95631,
+   "ci": [
+    -5.25287,
+    -0.659749
+   ],
+   "p": 0.0116338
+  },
+  "follow_up, after controls": {
+   "repositories": 248,
+   "units": 47859,
+   "difference": 1.30174,
+   "ci": [
+    -1.04035,
+    3.64383
+   ],
+   "p": 0.275989
+  },
+  "lines, after controls": {
+   "repositories": 235,
+   "units": 43945,
+   "ratio": 1.3174,
+   "ci": [
+    1.14641,
+    1.5139
+   ],
+   "p": 0.000101817,
+   "log_ratio": 0.275659
+  }
+ },
+ "tasks that call a skill only after their first session": {
+  "tasks": 1204,
+  "% with a follow-up round": 100.0
+ },
+ "by ask type": {
+  "Code Authoring": {
+   "lines": {
+    "repositories": 146,
+    "units": [
+     7160,
+     16976
+    ],
+    "medians": [
+     225.25,
+     154.5
+    ],
+    "means": [
+     606.144,
+     296.353
+    ],
+    "ratio": 1.59669,
+    "ci": [
+     1.32853,
+     1.95926
+    ],
+    "p": 1.14244e-06,
+    "repositories_higher_%": 69.863,
+    "repositories_lower_%": 29.4521
+   }
+  },
+  "Delegation": {
+   "lines": {
+    "repositories": 61,
+    "units": [
+     2335,
+     2671
+    ],
+    "medians": [
+     216.0,
+     150.0
+    ],
+    "means": [
+     783.246,
+     526.139
+    ],
+    "ratio": 1.31961,
+    "ci": [
+     1.012,
+     1.71446
+    ],
+    "p": 0.0221542,
+    "repositories_higher_%": 65.5738,
+    "repositories_lower_%": 34.4262
+   }
+  },
+  "Failure Reporting": {
+   "lines": {
+    "repositories": 59,
+    "units": [
+     2535,
+     5042
+    ],
+    "medians": [
+     67.0,
+     66.0
+    ],
+    "means": [
+     211.195,
+     136.966
+    ],
+    "ratio": 1.17492,
+    "ci": [
+     0.857345,
+     1.60769
+    ],
+    "p": 0.411822,
+    "repositories_higher_%": 50.8475,
+    "repositories_lower_%": 47.4576
+   }
+  },
+  "Inquiry": {
+   "lines": {
+    "repositories": 8,
+    "units": [
+     91,
+     124
+    ],
+    "medians": [
+     343.25,
+     131.75
+    ],
+    "means": [
+     802.875,
+     304.75
+    ],
+    "ratio": 3.344,
+    "ci": [
+     2.29915,
+     4.66371
+    ],
+    "p": 0.0078125,
+    "repositories_higher_%": 100.0,
+    "repositories_lower_%": 0.0
+   }
+  },
+  "Others": {
+   "lines": {
+    "repositories": 2,
+    "units": [
+     24,
+     149
+    ],
+    "medians": [
+     229.0,
+     235.0
+    ],
+    "means": [
+     229.0,
+     235.0
+    ],
+    "ratio": 0.903714,
+    "ci": [
+     0.676329,
+     1.20755
+    ],
+    "p": 1.0,
+    "repositories_higher_%": 50.0,
+    "repositories_lower_%": 50.0
+   }
+  },
+  "Validation": {
+   "lines": {
+    "repositories": 10,
+    "units": [
+     258,
+     421
+    ],
+    "medians": [
+     650.5,
+     430.25
+    ],
+    "means": [
+     1693.8,
+     1152.5
+    ],
+    "ratio": 1.22358,
+    "ci": [
+     0.727759,
+     2.21134
+    ],
+    "p": 0.820312,
+    "repositories_higher_%": 40.0,
+    "repositories_lower_%": 50.0
+   }
+  }
+ },
+ "by skill category, against the non-skill tasks of the same repositories": {
+  "Code Generation": {
+   "merged": {
+    "repositories": 74,
+    "units": [
+     2979,
+     15730
+    ],
+    "medians": [
+     85.7092,
+     82.7734
+    ],
+    "means": [
+     80.6134,
+     81.5073
+    ],
+    "difference": -0.893892,
+    "ci": [
+     -4.75831,
+     2.87758
+    ],
+    "p": 0.927829,
+    "repositories_higher_%": 51.3514,
+    "repositories_lower_%": 39.1892
+   },
+   "lines": {
+    "repositories": 78,
+    "units": [
+     3187,
+     16270
+    ],
+    "medians": [
+     250.5,
+     140.0
+    ],
+    "means": [
+     628.59,
+     230.821
+    ],
+    "ratio": 1.99005,
+    "ci": [
+     1.49065,
+     2.6942
+    ],
+    "p": 5.89853e-06,
+    "repositories_higher_%": 70.5128,
+    "repositories_lower_%": 29.4872
+   }
+  },
+  "Debug & Analysis": {
+   "merged": {
+    "repositories": 65,
+    "units": [
+     2762,
+     17463
+    ],
+    "medians": [
+     82.5436,
+     81.875
+    ],
+    "means": [
+     79.1513,
+     81.3874
+    ],
+    "difference": -2.2361,
+    "ci": [
+     -6.38293,
+     1.6788
+    ],
+    "p": 0.663759,
+    "repositories_higher_%": 53.8462,
+    "repositories_lower_%": 43.0769
+   },
+   "lines": {
+    "repositories": 70,
+    "units": [
+     3029,
+     18023
+    ],
+    "medians": [
+     168.0,
+     132.5
+    ],
+    "means": [
+     653.386,
+     286.771
+    ],
+    "ratio": 1.56997,
+    "ci": [
+     1.1856,
+     2.12086
+    ],
+    "p": 0.00236347,
+    "repositories_higher_%": 65.7143,
+    "repositories_lower_%": 32.8571
+   }
+  },
+  "Version Control": {
+   "merged": {
+    "repositories": 51,
+    "units": [
+     3258,
+     15221
+    ],
+    "medians": [
+     91.6667,
+     82.2134
+    ],
+    "means": [
+     81.5116,
+     79.1078
+    ],
+    "difference": 2.40379,
+    "ci": [
+     -1.94826,
+     6.79335
+    ],
+    "p": 0.216463,
+    "repositories_higher_%": 54.902,
+    "repositories_lower_%": 33.3333
+   },
+   "lines": {
+    "repositories": 54,
+    "units": [
+     3362,
+     16416
+    ],
+    "medians": [
+     175.25,
+     145.0
+    ],
+    "means": [
+     438.241,
+     401.407
+    ],
+    "ratio": 1.5253,
+    "ci": [
+     1.0999,
+     2.1788
+    ],
+    "p": 0.0212198,
+    "repositories_higher_%": 61.1111,
+    "repositories_lower_%": 35.1852
+   }
+  },
+  "Infrastructure": {
+   "merged": {
+    "repositories": 65,
+    "units": [
+     4587,
+     19608
+    ],
+    "medians": [
+     80.9735,
+     84.127
+    ],
+    "means": [
+     76.7678,
+     80.9287
+    ],
+    "difference": -4.16089,
+    "ci": [
+     -8.73912,
+     0.170022
+    ],
+    "p": 0.210062,
+    "repositories_higher_%": 41.5385,
+    "repositories_lower_%": 52.3077
+   },
+   "lines": {
+    "repositories": 74,
+    "units": [
+     4875,
+     20544
+    ],
+    "medians": [
+     211.0,
+     92.5
+    ],
+    "means": [
+     454.892,
+     200.311
+    ],
+    "ratio": 2.02656,
+    "ci": [
+     1.56495,
+     2.62802
+    ],
+    "p": 1.48599e-06,
+    "repositories_higher_%": 78.3784,
+    "repositories_lower_%": 20.2703
+   }
+  },
+  "Other": {
+   "merged": {
+    "repositories": 26,
+    "units": [
+     806,
+     10931
+    ],
+    "medians": [
+     82.8173,
+     83.9634
+    ],
+    "means": [
+     78.8646,
+     80.1996
+    ],
+    "difference": -1.335,
+    "ci": [
+     -9.39171,
+     5.60154
+    ],
+    "p": 0.670973,
+    "repositories_higher_%": 57.6923,
+    "repositories_lower_%": 42.3077
+   },
+   "lines": {
+    "repositories": 29,
+    "units": [
+     865,
+     11109
+    ],
+    "medians": [
+     225.5,
+     110.0
+    ],
+    "means": [
+     459.052,
+     205.466
+    ],
+    "ratio": 1.85938,
+    "ci": [
+     1.1848,
+     2.95334
+    ],
+    "p": 0.0121093,
+    "repositories_higher_%": 75.8621,
+    "repositories_lower_%": 24.1379
+   }
+  }
+ },
+ "Table 4: repositories with 50+ sessions": {
+  "merged": {
+   "repositories": 168,
+   "units": [
+    12328,
+    29573
+   ],
+   "medians": [
+    80.9907,
+    82.2058
+   ],
+   "means": [
+    79.0461,
+    80.1517
+   ],
+   "difference": -1.10563,
+   "ci": [
+    -3.35829,
+    0.989871
+   ],
+   "p": 0.463332,
+   "repositories_higher_%": 49.4048,
+   "repositories_lower_%": 46.4286
+  },
+  "lines": {
+   "repositories": 173,
+   "units": [
+    12964,
+    30692
+   ],
+   "medians": [
+    197.0,
+    135.0
+   ],
+   "means": [
+    409.367,
+    220.902
+   ],
+   "ratio": 1.54369,
+   "ci": [
+    1.30543,
+    1.82095
+   ],
+   "p": 1.06558e-07,
+   "repositories_higher_%": 67.6301,
+   "repositories_lower_%": 32.3699
+  },
+  "merged, after controls": {
+   "repositories": 168,
+   "units": 41901,
+   "difference": -2.00434,
+   "ci": [
+    -4.21564,
+    0.206951
+   ],
+   "p": 0.0756394
+  },
+  "lines, after controls": {
+   "repositories": 173,
+   "units": 43656,
+   "ratio": 1.51548,
+   "ci": [
+    1.32218,
+    1.73703
+   ],
+   "p": 2.34631e-09,
+   "log_ratio": 0.415732
+  }
+ }
+}

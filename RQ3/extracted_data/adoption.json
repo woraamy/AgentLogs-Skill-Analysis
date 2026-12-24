@@ -1,0 +1,585 @@
+{
+ "main (90-day windows)": {
+  "merged, all tasks": {
+   "repositories": 274,
+   "estimate": 0.78534,
+   "pre": 70.8352,
+   "post": 75.8122,
+   "control_pre": 74.8813,
+   "control_post": 79.073,
+   "ci": [
+    -1.50348,
+    3.02665
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 247,
+   "estimate": 1.26989,
+   "pre": 70.8352,
+   "post": 75.8122,
+   "control_pre": 74.8813,
+   "control_post": 79.073,
+   "ci": [
+    -1.09398,
+    3.65366
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 283,
+   "estimate": 1.67604,
+   "pre": 35.3466,
+   "post": 33.1051,
+   "control_pre": 36.1709,
+   "control_post": 32.2533,
+   "ci": [
+    -0.570763,
+    4.09953
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 255,
+   "estimate": -0.381333,
+   "pre": 35.3466,
+   "post": 33.1051,
+   "control_pre": 36.1709,
+   "control_post": 32.2533,
+   "ci": [
+    -2.92809,
+    2.18333
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 277,
+   "estimate": 1.16939,
+   "ci": [
+    1.02526,
+    1.32162
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 250,
+   "estimate": 1.06772,
+   "ci": [
+    0.933846,
+    1.22447
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 277,
+   "estimate": 1.05845,
+   "ci": [
+    0.996164,
+    1.12384
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 250,
+   "estimate": 1.01451,
+   "ci": [
+    0.953059,
+    1.08169
+   ]
+  }
+ },
+ "placebo date 90 days earlier": {
+  "merged, all tasks": {
+   "repositories": 147,
+   "estimate": 2.95789,
+   "pre": 66.0136,
+   "post": 72.0288,
+   "control_pre": 72.7306,
+   "control_post": 75.7878,
+   "ci": [
+    -0.0308785,
+    6.01897
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 146,
+   "estimate": 2.60769,
+   "pre": 66.0136,
+   "post": 72.0288,
+   "control_pre": 72.7306,
+   "control_post": 75.7878,
+   "ci": [
+    -0.293208,
+    5.42727
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 148,
+   "estimate": -1.29201,
+   "pre": 42.643,
+   "post": 37.1716,
+   "control_pre": 39.1272,
+   "control_post": 34.9479,
+   "ci": [
+    -4.70586,
+    2.27784
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 147,
+   "estimate": -1.70424,
+   "pre": 42.643,
+   "post": 37.1716,
+   "control_pre": 39.1272,
+   "control_post": 34.9479,
+   "ci": [
+    -4.92119,
+    1.88304
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 148,
+   "estimate": 1.20085,
+   "ci": [
+    1.03347,
+    1.39704
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 147,
+   "estimate": 1.20222,
+   "ci": [
+    1.03307,
+    1.40041
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 148,
+   "estimate": 1.06019,
+   "ci": [
+    0.980119,
+    1.14238
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 147,
+   "estimate": 1.06102,
+   "ci": [
+    0.982167,
+    1.14956
+   ]
+  }
+ },
+ "developer-directed tasks": {
+  "merged, all tasks": {
+   "repositories": 273,
+   "estimate": 0.933017,
+   "pre": 70.7555,
+   "post": 75.8589,
+   "control_pre": 74.9112,
+   "control_post": 79.0815,
+   "ci": [
+    -1.37797,
+    3.29069
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 244,
+   "estimate": 1.59901,
+   "pre": 70.7555,
+   "post": 75.8589,
+   "control_pre": 74.9112,
+   "control_post": 79.0815,
+   "ci": [
+    -0.728445,
+    3.84267
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 282,
+   "estimate": 1.79673,
+   "pre": 35.3075,
+   "post": 33.2269,
+   "control_pre": 36.1997,
+   "control_post": 32.3223,
+   "ci": [
+    -0.507364,
+    4.20062
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 253,
+   "estimate": -0.21607,
+   "pre": 35.3075,
+   "post": 33.2269,
+   "control_pre": 36.1997,
+   "control_post": 32.3223,
+   "ci": [
+    -2.70066,
+    2.38557
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 276,
+   "estimate": 1.16134,
+   "ci": [
+    1.02046,
+    1.31475
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 248,
+   "estimate": 1.06118,
+   "ci": [
+    0.928192,
+    1.21646
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 276,
+   "estimate": 1.05952,
+   "ci": [
+    0.999364,
+    1.12441
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 248,
+   "estimate": 1.01585,
+   "ci": [
+    0.953156,
+    1.08268
+   ]
+  }
+ },
+ "60-day windows": {
+  "merged, all tasks": {
+   "repositories": 240,
+   "estimate": 1.3195,
+   "pre": 72.2146,
+   "post": 76.1636,
+   "control_pre": 76.1599,
+   "control_post": 78.7893,
+   "ci": [
+    -1.17721,
+    3.86922
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 218,
+   "estimate": 2.11955,
+   "pre": 72.2146,
+   "post": 76.1636,
+   "control_pre": 76.1599,
+   "control_post": 78.7893,
+   "ci": [
+    -0.394928,
+    4.77259
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 250,
+   "estimate": 1.45498,
+   "pre": 35.8738,
+   "post": 33.964,
+   "control_pre": 36.4306,
+   "control_post": 33.0658,
+   "ci": [
+    -1.12339,
+    4.22925
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 225,
+   "estimate": -0.499355,
+   "pre": 35.8738,
+   "post": 33.964,
+   "control_pre": 36.4306,
+   "control_post": 33.0658,
+   "ci": [
+    -3.16081,
+    2.2439
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 245,
+   "estimate": 1.06055,
+   "ci": [
+    0.92086,
+    1.21628
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 222,
+   "estimate": 0.962584,
+   "ci": [
+    0.83622,
+    1.10794
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 245,
+   "estimate": 1.04273,
+   "ci": [
+    0.977299,
+    1.11213
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 222,
+   "estimate": 1.00743,
+   "ci": [
+    0.942503,
+    1.0779
+   ]
+  }
+ },
+ "120-day windows": {
+  "merged, all tasks": {
+   "repositories": 294,
+   "estimate": 1.04987,
+   "pre": 69.5798,
+   "post": 76.311,
+   "control_pre": 73.6967,
+   "control_post": 79.3781,
+   "ci": [
+    -1.15322,
+    3.24018
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 268,
+   "estimate": 1.59114,
+   "pre": 69.5798,
+   "post": 76.311,
+   "control_pre": 73.6967,
+   "control_post": 79.3781,
+   "ci": [
+    -0.805076,
+    3.8684
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 305,
+   "estimate": 1.13206,
+   "pre": 35.2457,
+   "post": 31.7348,
+   "control_pre": 36.1805,
+   "control_post": 31.5376,
+   "ci": [
+    -1.12254,
+    3.44624
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 278,
+   "estimate": -1.30922,
+   "pre": 35.2457,
+   "post": 31.7348,
+   "control_pre": 36.1805,
+   "control_post": 31.5376,
+   "ci": [
+    -3.56135,
+    1.069
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 299,
+   "estimate": 1.1961,
+   "ci": [
+    1.06446,
+    1.34905
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 272,
+   "estimate": 1.07945,
+   "ci": [
+    0.948397,
+    1.23481
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 299,
+   "estimate": 1.05916,
+   "ci": [
+    1.00017,
+    1.12142
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 272,
+   "estimate": 1.01496,
+   "ci": [
+    0.954835,
+    1.07876
+   ]
+  }
+ },
+ "control: never and not yet adopted": {
+  "merged, all tasks": {
+   "repositories": 274,
+   "estimate": 0.67334,
+   "pre": 70.8352,
+   "post": 75.8122,
+   "control_pre": 74.6281,
+   "control_post": 78.9318,
+   "ci": [
+    -1.61618,
+    2.92036
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 247,
+   "estimate": 1.15381,
+   "pre": 70.8352,
+   "post": 75.8122,
+   "control_pre": 74.6281,
+   "control_post": 78.9318,
+   "ci": [
+    -1.21132,
+    3.53171
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 283,
+   "estimate": 1.72781,
+   "pre": 35.3466,
+   "post": 33.1051,
+   "control_pre": 36.191,
+   "control_post": 32.2216,
+   "ci": [
+    -0.509772,
+    4.14871
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 255,
+   "estimate": -0.327982,
+   "pre": 35.3466,
+   "post": 33.1051,
+   "control_pre": 36.191,
+   "control_post": 32.2216,
+   "ci": [
+    -2.8705,
+    2.2385
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 277,
+   "estimate": 1.16068,
+   "ci": [
+    1.0176,
+    1.31189
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 250,
+   "estimate": 1.05987,
+   "ci": [
+    0.92728,
+    1.21596
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 277,
+   "estimate": 1.05588,
+   "ci": [
+    0.993734,
+    1.12107
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 250,
+   "estimate": 1.01211,
+   "ci": [
+    0.950695,
+    1.07908
+   ]
+  }
+ },
+ "control: later adopters only": {
+  "merged, all tasks": {
+   "repositories": 152,
+   "estimate": -3.79051,
+   "pre": 66.5735,
+   "post": 72.5232,
+   "control_pre": 62.719,
+   "control_post": 72.4592,
+   "ci": [
+    -6.73646,
+    -0.816197
+   ]
+  },
+  "merged, non-skill tasks": {
+   "repositories": 139,
+   "estimate": -3.74941,
+   "pre": 66.5735,
+   "post": 72.5232,
+   "control_pre": 62.719,
+   "control_post": 72.4592,
+   "ci": [
+    -6.50166,
+    -0.870198
+   ]
+  },
+  "follow_up, all tasks": {
+   "repositories": 156,
+   "estimate": 4.83636,
+   "pre": 36.4756,
+   "post": 36.462,
+   "control_pre": 37.9313,
+   "control_post": 33.0814,
+   "ci": [
+    1.70141,
+    7.9506
+   ]
+  },
+  "follow_up, non-skill tasks": {
+   "repositories": 144,
+   "estimate": 3.29692,
+   "pre": 36.4756,
+   "post": 36.462,
+   "control_pre": 37.9313,
+   "control_post": 33.0814,
+   "ci": [
+    -0.0617155,
+    6.62296
+   ]
+  },
+  "log_lines, all tasks": {
+   "repositories": 155,
+   "estimate": 0.916995,
+   "ci": [
+    0.784362,
+    1.08488
+   ]
+  },
+  "log_lines, non-skill tasks": {
+   "repositories": 142,
+   "estimate": 0.862399,
+   "ci": [
+    0.72476,
+    1.02171
+   ]
+  },
+  "log_files, all tasks": {
+   "repositories": 155,
+   "estimate": 0.965337,
+   "ci": [
+    0.896199,
+    1.04476
+   ]
+  },
+  "log_files, non-skill tasks": {
+   "repositories": 142,
+   "estimate": 0.925742,
+   "ci": [
+    0.853101,
+    1.00044
+   ]
+  }
+ },
+ "merge rate by month, relative to the month before adoption": {
+  "-4": -3.42127,
+  "-3": -1.95915,
+  "-2": -0.42132,
+  "-1": 0.0,
+  "0": 0.141505,
+  "1": 0.0602519,
+  "2": 0.169708
+ }
+}

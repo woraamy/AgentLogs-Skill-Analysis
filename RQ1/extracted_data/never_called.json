@@ -1,0 +1,7 @@
+{
+ "repositories with session logs that never called a skill": 37737,
+ "of these, repositories that hold a skill": 2109,
+ "without a logged session after the skill became available": 1266,
+ "with a logged session after": 843,
+ "median number of these sessions": 2.0
+}

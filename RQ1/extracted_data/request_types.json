@@ -1,0 +1,120 @@
+{
+ "labelled": {
+  "sessions": 103369,
+  "tasks": 58942
+ },
+ "% of tasks that call a skill": {
+  "code_creation": 27.824,
+  "code_change": 23.022,
+  "code_unspecified": 26.7389,
+  "failure_log": 16.4723,
+  "failure_symptom": 21.2618,
+  "failure_unspecified": 18.4732,
+  "question_plan": 21.5395,
+  "question_project": 15.1725,
+  "question_general": 17.8317,
+  "review_code": 26.6658,
+  "review_runtime": 23.2506,
+  "documentation": 25.5544,
+  "dev_operation": 34.0677,
+  "other": 9.51291
+ },
+ "Figure 4: skill use relative to all requests in the same repositories": {
+  "code_creation": 1.29144,
+  "code_change": 0.85637,
+  "code_unspecified": 1.2968,
+  "failure_log": 0.779156,
+  "failure_symptom": 0.974507,
+  "failure_unspecified": 0.878025,
+  "question_plan": 0.663767,
+  "question_project": 0.405529,
+  "question_general": 0.67872,
+  "review_code": 1.0883,
+  "review_runtime": 0.982673,
+  "documentation": 1.10383,
+  "dev_operation": 1.46995,
+  "other": 0.41343
+ },
+ "the same within session-length bands": {
+  "<100": {
+   "code_creation": 1.42766,
+   "code_change": 0.852398,
+   "code_unspecified": 0.731419,
+   "failure_log": 0.798614,
+   "failure_symptom": 0.718231,
+   "failure_unspecified": 0.841325,
+   "question_plan": 0.739838,
+   "question_project": 0.412404,
+   "question_general": 0.870406,
+   "review_code": 1.12889,
+   "review_runtime": 0.922172,
+   "documentation": 1.20757,
+   "dev_operation": 1.65441,
+   "other": 0.35528
+  },
+  "100-499": {
+   "code_creation": 1.00939,
+   "code_change": 0.847237,
+   "code_unspecified": 1.16772,
+   "failure_log": 0.808321,
+   "failure_symptom": 0.944153,
+   "failure_unspecified": 0.82057,
+   "question_plan": 0.832619,
+   "question_project": 0.58624,
+   "question_general": 0.856051,
+   "review_code": 0.983677,
+   "review_runtime": 0.953778,
+   "documentation": 1.10353,
+   "dev_operation": 1.221,
+   "other": 0.868747
+  }
+ },
+ "% of labelled sessions in these two bands": 97.2013,
+ "% of code_creation sessions with 100-499 entries": 74.6562,
+ "Cramér's V, request type and skill use, per repository (bias-corrected)": {
+  "repositories": 317,
+  "median": 0.232328,
+  "median_ci": [
+   0.202704,
+   0.267165
+  ],
+  "q1": 0.068566,
+  "q3": 0.400091,
+  "mean": 0.270736,
+  "mean_ci": [
+   0.245667,
+   0.297683
+  ]
+ },
+ "within skill sessions, by dominant request type": {
+  "median skill calls": {
+   "code_change": 1.0,
+   "code_creation": 1.0,
+   "code_unspecified": 1.0,
+   "dev_operation": 1.0,
+   "documentation": 1.0,
+   "failure_log": 1.0,
+   "failure_symptom": 1.0,
+   "failure_unspecified": 1.0,
+   "other": 1.0,
+   "question_general": 1.0,
+   "question_plan": 1.0,
+   "question_project": 1.0,
+   "review_code": 1.0,
+   "review_runtime": 1.0
+  },
+  "Kruskal-Wallis, skill calls": {
+   "H": 264.076,
+   "p": 7.57799e-49,
+   "epsilon squared": 0.0127536,
+   "sessions": 20707
+  },
+  "Kruskal-Wallis, distinct skills": {
+   "H": 354.077,
+   "p": 1.0761e-67,
+   "epsilon squared": 0.0171002,
+   "sessions": 20707
+  },
+  "Cramér's V, request type and first call before any work step": 0.16665
+ }
+}

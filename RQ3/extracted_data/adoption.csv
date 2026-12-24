@@ -1,0 +1,57 @@
+scenario,outcome,tasks_after,repositories,measure,estimate,low,high,pre,post,control_pre,control_post
+main (90-day windows),merged,all tasks,274,difference in %,0.78534,-1.50348,3.02665,70.8352,75.8122,74.8813,79.073
+main (90-day windows),merged,non-skill tasks,247,difference in %,1.26989,-1.09398,3.65366,70.8352,75.8122,74.8813,79.073
+main (90-day windows),follow_up,all tasks,283,difference in %,1.67604,-0.570763,4.09953,35.3466,33.1051,36.1709,32.2533
+main (90-day windows),follow_up,non-skill tasks,255,difference in %,-0.381333,-2.92809,2.18333,35.3466,33.1051,36.1709,32.2533
+main (90-day windows),log_lines,all tasks,277,ratio,1.16939,1.02526,1.32162,,,,
+main (90-day windows),log_lines,non-skill tasks,250,ratio,1.06772,0.933846,1.22447,,,,
+main (90-day windows),log_files,all tasks,277,ratio,1.05845,0.996164,1.12384,,,,
+main (90-day windows),log_files,non-skill tasks,250,ratio,1.01451,0.953059,1.08169,,,,
+placebo date 90 days earlier,merged,all tasks,147,difference in %,2.95789,-0.0308785,6.01897,66.0136,72.0288,72.7306,75.7878
+placebo date 90 days earlier,merged,non-skill tasks,146,difference in %,2.60769,-0.293208,5.42727,66.0136,72.0288,72.7306,75.7878
+placebo date 90 days earlier,follow_up,all tasks,148,difference in %,-1.29201,-4.70586,2.27784,42.643,37.1716,39.1272,34.9479
+placebo date 90 days earlier,follow_up,non-skill tasks,147,difference in %,-1.70424,-4.92119,1.88304,42.643,37.1716,39.1272,34.9479
+placebo date 90 days earlier,log_lines,all tasks,148,ratio,1.20085,1.03347,1.39704,,,,
+placebo date 90 days earlier,log_lines,non-skill tasks,147,ratio,1.20222,1.03307,1.40041,,,,
+placebo date 90 days earlier,log_files,all tasks,148,ratio,1.06019,0.980119,1.14238,,,,
+placebo date 90 days earlier,log_files,non-skill tasks,147,ratio,1.06102,0.982167,1.14956,,,,
+developer-directed tasks,merged,all tasks,273,difference in %,0.933017,-1.37797,3.29069,70.7555,75.8589,74.9112,79.0815
+developer-directed tasks,merged,non-skill tasks,244,difference in %,1.59901,-0.728445,3.84267,70.7555,75.8589,74.9112,79.0815
+developer-directed tasks,follow_up,all tasks,282,difference in %,1.79673,-0.507364,4.20062,35.3075,33.2269,36.1997,32.3223
+developer-directed tasks,follow_up,non-skill tasks,253,difference in %,-0.21607,-2.70066,2.38557,35.3075,33.2269,36.1997,32.3223
+developer-directed tasks,log_lines,all tasks,276,ratio,1.16134,1.02046,1.31475,,,,
+developer-directed tasks,log_lines,non-skill tasks,248,ratio,1.06118,0.928192,1.21646,,,,
+developer-directed tasks,log_files,all tasks,276,ratio,1.05952,0.999364,1.12441,,,,
+developer-directed tasks,log_files,non-skill tasks,248,ratio,1.01585,0.953156,1.08268,,,,
+60-day windows,merged,all tasks,240,difference in %,1.3195,-1.17721,3.86922,72.2146,76.1636,76.1599,78.7893
+60-day windows,merged,non-skill tasks,218,difference in %,2.11955,-0.394928,4.77259,72.2146,76.1636,76.1599,78.7893
+60-day windows,follow_up,all tasks,250,difference in %,1.45498,-1.12339,4.22925,35.8738,33.964,36.4306,33.0658
+60-day windows,follow_up,non-skill tasks,225,difference in %,-0.499355,-3.16081,2.2439,35.8738,33.964,36.4306,33.0658
+60-day windows,log_lines,all tasks,245,ratio,1.06055,0.92086,1.21628,,,,
+60-day windows,log_lines,non-skill tasks,222,ratio,0.962584,0.83622,1.10794,,,,
+60-day windows,log_files,all tasks,245,ratio,1.04273,0.977299,1.11213,,,,
+60-day windows,log_files,non-skill tasks,222,ratio,1.00743,0.942503,1.0779,,,,
+120-day windows,merged,all tasks,294,difference in %,1.04987,-1.15322,3.24018,69.5798,76.311,73.6967,79.3781
+120-day windows,merged,non-skill tasks,268,difference in %,1.59114,-0.805076,3.8684,69.5798,76.311,73.6967,79.3781
+120-day windows,follow_up,all tasks,305,difference in %,1.13206,-1.12254,3.44624,35.2457,31.7348,36.1805,31.5376
+120-day windows,follow_up,non-skill tasks,278,difference in %,-1.30922,-3.56135,1.069,35.2457,31.7348,36.1805,31.5376
+120-day windows,log_lines,all tasks,299,ratio,1.1961,1.06446,1.34905,,,,
+120-day windows,log_lines,non-skill tasks,272,ratio,1.07945,0.948397,1.23481,,,,
+120-day windows,log_files,all tasks,299,ratio,1.05916,1.00017,1.12142,,,,
+120-day windows,log_files,non-skill tasks,272,ratio,1.01496,0.954835,1.07876,,,,
+control: never and not yet adopted,merged,all tasks,274,difference in %,0.67334,-1.61618,2.92036,70.8352,75.8122,74.6281,78.9318
+control: never and not yet adopted,merged,non-skill tasks,247,difference in %,1.15381,-1.21132,3.53171,70.8352,75.8122,74.6281,78.9318
+control: never and not yet adopted,follow_up,all tasks,283,difference in %,1.72781,-0.509772,4.14871,35.3466,33.1051,36.191,32.2216
+control: never and not yet adopted,follow_up,non-skill tasks,255,difference in %,-0.327982,-2.8705,2.2385,35.3466,33.1051,36.191,32.2216
+control: never and not yet adopted,log_lines,all tasks,277,ratio,1.16068,1.0176,1.31189,,,,
+control: never and not yet adopted,log_lines,non-skill tasks,250,ratio,1.05987,0.92728,1.21596,,,,
+control: never and not yet adopted,log_files,all tasks,277,ratio,1.05588,0.993734,1.12107,,,,
+control: never and not yet adopted,log_files,non-skill tasks,250,ratio,1.01211,0.950695,1.07908,,,,
+control: later adopters only,merged,all tasks,152,difference in %,-3.79051,-6.73646,-0.816197,66.5735,72.5232,62.719,72.4592
+control: later adopters only,merged,non-skill tasks,139,difference in %,-3.74941,-6.50166,-0.870198,66.5735,72.5232,62.719,72.4592
+control: later adopters only,follow_up,all tasks,156,difference in %,4.83636,1.70141,7.9506,36.4756,36.462,37.9313,33.0814
+control: later adopters only,follow_up,non-skill tasks,144,difference in %,3.29692,-0.0617155,6.62296,36.4756,36.462,37.9313,33.0814
+control: later adopters only,log_lines,all tasks,155,ratio,0.916995,0.784362,1.08488,,,,
+control: later adopters only,log_lines,non-skill tasks,142,ratio,0.862399,0.72476,1.02171,,,,
+control: later adopters only,log_files,all tasks,155,ratio,0.965337,0.896199,1.04476,,,,
+control: later adopters only,log_files,non-skill tasks,142,ratio,0.925742,0.853101,1.00044,,,,
